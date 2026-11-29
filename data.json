@@ -1,16 +1,16 @@
 {
- "updatedAtKST": "2026-11-28 13:39",
+ "updatedAtKST": "2026-11-29 12:37",
  "trends": [
-  "이현중",
-  "미국 시민권",
-  "남대문시장",
-  "한능검 81회 정답",
-  "이찬원",
-  "닥터 둠",
-  "샌안토니오 대 la 레이커스",
-  "tear gas",
-  "실업급여",
-  "브론슨 리드"
+  "김영광",
+  "이정훈",
+  "정상빈",
+  "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
+  "tsmc",
+  "여자 축구",
+  "mls",
+  "제주특별자치도",
+  "반도체산업",
+  "고우석"
  ],
  "news": [],
  "hot": [
@@ -41,13 +41,25 @@
   {
    "plats": [
     "x",
-    "reels"
+    "threads"
    ],
-   "tag": "AI",
-   "t": "백화점 주차요원 복장에 민원? 낭만 근무복 글 화제",
-   "q": "백화점 주차요원 복장에 민원? 낭만",
-   "heat": "시사매거진 · 11/28 01:14",
-   "article": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHY1FCQThIZDdQN2tNX05wRl9UcjdPdEU4c3FONm1LdGRZOHlwZVhuejZkMmtZQ2xDMFUxdlBEWnFfTG96eHNZaHNYUWZZV1FrWlpSd3RCVV9KclVFUlFTS3QtV0VuQlZDVWJyWWtKc2h6S2xoTkdVY0h6OA?oc=5",
+   "tag": "밈",
+   "t": "궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'",
+   "q": "서양풍 로판",
+   "heat": "연합뉴스 · 11/29 08:37",
+   "article": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZlhyVkVVUGNja1lpb1VNR2hXX1plSHNtX21sb1NWMVhGUkdiWk9mdFVDM01fWEdhcElSZnZXWFRlUkN4Yml4akI0S2VEUXNIYTdXX2lvQVlfNVXSAWBBVV95cUxOYkVVb0tRU0o5X0JzREJyeGkzVV9pNzVyWm5Ga0VQTnFWVWRzZHMyekdXMXgyTmtCTXRxd2ZydUhIamJXTldEejNnVFdNcms0cVdRejE3YVhxYUl6dVI1REk?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "원주시, 신규 공무원의 일상 담은 영상 ‘화제’조회수 30만회 기록",
+   "q": "화제",
+   "heat": "강원타임즈 · 11/26 22:15",
+   "article": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnSmtSZktyMkViRVd4Nkp4VFVueUFqVWJLQWhYNW9uYm9KbnlfM3cwVlE1RlkzU09OWDVyOERZUjJ1Z0lWLVkxS0RZOGpXcE9LdzNkYmlWWDdoOEhvMWpn?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -65,13 +77,37 @@
   {
    "plats": [
     "x",
-    "threads"
+    "reels"
    ],
-   "tag": "밈",
-   "t": "원주시, 신규 공무원의 일상 담은 영상 '화제' 조회수 30만 회 기록",
-   "q": "화제",
-   "heat": "한국시사경제 · 11/26 08:32",
-   "article": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oUWdYakpscHI3REZCeXZyb2JDRFFZMUtTb2pvQ1djcWFXY041VUhQTG1LNnp5ODQ2Ymk0NTMxRjV2MGV1TkZXRmJLNFhwYmpqcnJhZGhWZE9VU3VrWTlnamg2Ukl0YUtHMnc?oc=5",
+   "tag": "AI",
+   "t": "EBS사장 최종후보자 신삼수·정성욱·추덕담",
+   "q": "EBS사장 최종후보자 신삼수 정성욱 추덕담",
+   "heat": "미디어스 · 11/28 20:21",
+   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbGFxSWRqUWMyWXc0LTRxRl9jczNaN2tRbTB3SllRbVQxRU1CREpCNjVlekpLVVFPOHdqTlAyQk5YVjRjOXo3U29jcXhEZl9Wek50VGFJNVdQeDNpa0w5Q2t5enQyc2NNWmdnVdIBcEFVX3lxTFAwY3h2YlhFTTEtdTM4THI5WmJqaFpSMHB5RW9NaHJhOE1tcVE5VGozQm44M3hZZEdyd084VEtIQXZhSFBuTzV3c2lLQXlHVVdDMmNGRGVfVHlDQlhpV3BQbTNpTU5WX0N4dVVUcUw1TUk?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "‘빅쇼트’ 마이클 버리, 시장 반등 속 포트폴리오 화제···“지금은 거의 전면 롱 포지션”",
+   "q": "빅쇼트",
+   "heat": "Benzinga · 11/26 15:56",
+   "article": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQRl9FcG1hc1FZbDV4RTJpaXl6Qk14RmRvUTNycWpBOUVvUnU3d0g1eHBiejZYeTl1MDEyOFp4eEtkX3I5ZS0xc091bFRPNVdVcmFHUV9TV3JCZUF0bDJnbDEybWpsZHJ6MnAxV0pPcXJLejZUb1ZabEJ5eWIxUmpId3BuaWZwcUZ1WnFBcEt4VGdVX09uamFEcFVMaW4taFpqbDFhU0hhOGx0dHY5SXdyQXZlMmNJVUNpOVJoYnBaRktYTHNiQnM4WjJ1N0dUc2ZaMERYVnkxb3hCZFdUWWRxRjF4bFl1U1Z3aVBKSDNNTklZaVprUGhNYUxlZWdIUndRQVhyYU53Z3N6VXp6X281NEpKLS1DaDBHT1VnLXc4cUR2SGxUemMtQmhMRHFjMy1JaVRWMVI3Rm9FcjVLOVRVUTR3T3BEbnBjUG1F?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "괴산군, ‘2026 대한민국 정부혁신 박람회’서 우수 홍보 사례 공유",
+   "q": "2026 대한민국 정부혁신 박람회",
+   "heat": "내외뉴스통신 · 11/28 11:32",
+   "article": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQYW9IYk9FQkZKaVFYa29sbElsZVZKMzQ2QW8xdXM2Nk9ocGxBWlQwVU01ajZ2UnVneXhjS1l4ODRNdTA3d1RSMGtOenRoV19pdUw3VjV6V1ZiSVZMZHo2dEpPYm0wbUlYQ3BVWTVyX1TSAXBBVV95cUxQUGFvSGJPRUJGSmlRWGtvbGxJbGVWSjM0NkFvMXVzNjZPaHBsQVpUMFVNNWo2dlJ1Z3l4Y0tZeDg0TXUwN3dUUjBrTnp0aFdfaXVMN1Y1eldWYklWTGR6NnRKT2JtMG1JWENwVVk1cl9U?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -92,46 +128,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "'AI보다 더 인형 같은 미모'…화제의 수능영어 강사, \"더 발전하겠습니다\"",
-   "q": "AI보다 더 인형 같은 미모",
-   "heat": "네이트 · 11/26 07:01",
-   "article": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zM3hvSGliQnhkMlVZdG10V011bVc0T1ZKVFZpbHBfVTNSWjBVcHBScktIQlpmOVQ4NnNuaktjS0FjNV90eGRNSmh6N2RwRUV5d1dV?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "\"골프복 터질 듯 아찔한 몸매\" 페이지 스피라낵, 초미니 상의 입고 골프필드 등장…팬들 \"정말 감사합니다!\"",
-   "q": "골프복 터질 듯 아찔한 몸매",
-   "heat": "머니투데이 · 11/28 01:01",
-   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jNjZBNnhXa0s4NzRoaEdSSGtJU1RBZ013bHNEUmh0b2FDZUQ3OGJyblR2Q1B2VEN2Y1RjLVFtTHY2R1ZLcmxyR0dBTkViYk5QWDZiWmJVTkhGRDE0OHh5ZXVWODlacWVmTzUxWnZCTdIBb0FVX3lxTE5jNjZBNnhXa0s4NzRoaEdSSGtJU1RBZ013bHNEUmh0b2FDZUQ3OGJyblR2Q1B2VEN2Y1RjLVFtTHY2R1ZLcmxyR0dBTkViYk5QWDZiWmJVTkhGRDE0OHh5ZXVWODlacWVmTzUxWnZCTQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "[화제의 신간] 더 디사이더… “AI가 답을 내놓는 시대, 리더의 실력은 결국 결정으로 증명된다”",
-   "q": "화제의 신간 더 디사이더 “AI가",
-   "heat": "매일경제 · 11/25 16:43",
-   "article": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zVUtYTHNtQl9La1hGYmhEM0sxbDBKN2xXMkVCeXAwWXVSbUp0cDJGQ21tNmFSTGRNOTBEazR0djd2dWxRSDdMT1BWUkRTSWFvcnJYRQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "AI로 관절 각도·0.08초 오차까지 판독… 진화한 K팝 ‘칼군무’ 검증",
-   "q": "칼군무",
-   "heat": "스포츠동아 · 11/26 14:12",
-   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94cDA5QnRIcjdGd0pXTHRlb3MzOUszc3ZJMUM1bmpaeGhWNmczTUswcmMzRm5KeVRUMGF2M25JbXJPV3RTN3J0OFM3em5yWUctaU40dUxSVEdrR1FCNGdyMnllYnpaNnJ0dDc4REFB?oc=5",
+   "t": "‘골프 인플루언서 이번에는 해변 접수’ 케이티 시그먼드, 해변 비키니 사진 공개…팬들 \"눈부시다!\"",
+   "q": "골프 인플루언서 이번에는 해변 접수",
+   "heat": "머니투데이 · 11/28 05:51",
+   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSk9velpZaE4tblVtbEhaOHFibFdxMmp0VGw2b1Z5MmFUeXZvRjJ6Z3NUajFRNXB4WFhBb2lpOEZaclVINFZmY1RZNk9TUlpVcmpabTJhbWJjUDh2S2VKdHllaV92T1JXRTBtckNNUdIBb0FVX3lxTE5YSk9velpZaE4tblVtbEhaOHFibFdxMmp0VGw2b1Z5MmFUeXZvRjJ6Z3NUajFRNXB4WFhBb2lpOEZaclVINFZmY1RZNk9TUlpVcmpabTJhbWJjUDh2S2VKdHllaV92T1JXRTBtckNNUQ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
