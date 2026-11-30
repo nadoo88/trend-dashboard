@@ -1,19 +1,31 @@
 {
- "updatedAtKST": "2026-11-29 12:37",
+ "updatedAtKST": "2026-11-30 13:04",
  "trends": [
-  "김영광",
-  "이정훈",
-  "정상빈",
-  "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
-  "tsmc",
-  "여자 축구",
-  "mls",
-  "제주특별자치도",
-  "반도체산업",
-  "고우석"
+  "윤이나",
+  "리조트",
+  "김영익",
+  "주일석",
+  "증안펀드",
+  "정재승",
+  "폐기물",
+  "세종 중학교",
+  "수소 자동차",
+  "안드레아 바바소리"
  ],
  "news": [],
  "hot": [
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "[화제의 현장] 볼거리 풍성해진 울산문화박람회…정체·지속가능성 확보는 숙제",
+   "q": "화제의 현장 볼거리 풍성해진 울산문화박람회",
+   "heat": "울산매일 - 울산최초, 최고의 조간신문 · 11/29 19:47",
+   "article": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82M3R5bkd0dmVJVDBkTXRhR1hBbnZqNXh4VjNidi11N29XSVJqZVk0dTBPa1pETUJLdEduOTlTZUhBUkRxX3hiS0FiMmxHUmZ0OEFLWndBLXNDcU4zV1FkODdXM2g1ekRtWmfSAW5BVV95cUxPVVRpWEk5amZSWU5SSnhGTUttLXVESXBkamtQaVZJR204TG9BM3ZncEFfS2RnTjF5aDAwYTJrWlZKanh6bjV2c1pYQllJSWVERFdFY20teEFTTm9SWHV5d3VZbHZSdFBxTV9tV2tsUQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
@@ -40,6 +52,42 @@
   },
   {
    "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "숏폼",
+   "t": "베스티 ‘연애의 조건’ 13년 만 역주행 유튜브 뮤직 1억 스트리밍",
+   "q": "연애의 조건",
+   "heat": "뉴스엔 · 11/30 10:23",
+   "article": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xdGp4WDVOTVc4VnV1NGxBU0FJdTBra0RwWWI0RlNjQTRjNHZ1eGxjTzNBQm1Rek1od1VwV3hRQldBQjJ3TzNaY3k1ckZZeGtOV0hGaGZtdDNFSGJNekxSNkJwbXQ2bWpo?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "美 대입시험 기관도 뚫렸다…AI '아르텍스' 활용 사이버 공격 정황",
+   "q": "아르텍스",
+   "heat": "뉴시스 · 11/30 09:58",
+   "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53UFZYTmdmang0SXdWSy1yTUp1MGpNa1QyeXZTQktPLWRsZC1scHhxWUJqS2o0MHNFSlFSOHI2VFY0RUdKZkkzaVFQNDZXRjdxSkx1eFBudXNmNXh0UHp2QdIBeEFVX3lxTE1QOVlaTkpjQktfTUxFY2ZfMHQ3dTlhM0xCeHhIZmMtWm9Qa3JidjR4cmpNV3UwVmt6SVFITnJ1U0prZzFmY0g2bUJIZ0ZEUEtGT2RnRjJKYU00aHVfazZlUnA0enJhdWZkd3dCM2pUTVFVWVBJZFFNZA?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "숏폼",
+   "t": "베스티 ‘연애의 조건’, 숏폼 타고 역주행…유튜브 뮤직 1억 돌파",
+   "q": "연애의 조건",
+   "heat": "지피코리아 · 11/30 08:54",
+   "article": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xcDg0eWhKdEkwMVlSSGlmY1lkZVItZDBwS3l0OU1iS0tzQ2IxRTdLSEk1WEo0MFJIcnB5VUdIMzNXZGR4NnEtXzFibVBreXhFTU9CY2tOV3Z1ZFl3TjVlUjR4WFhvZ3hma2fSAW5BVV95cUxOYlluQkg5dm9vVmNvd2hvX0o2MlhxRDAtR1U3Z3hGTXd4ajZHLXVqRWE4TEx5M2JySjItYmV1S3Z5TDZMVmotNW5wVkFEVnRwLV8wQm83VGdTcG1ESFBKZlJTWThfN2pnVVN6NlhOQQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
     "x",
     "threads"
    ],
@@ -53,13 +101,13 @@
   {
    "plats": [
     "x",
-    "threads"
+    "reels"
    ],
-   "tag": "밈",
-   "t": "원주시, 신규 공무원의 일상 담은 영상 ‘화제’조회수 30만회 기록",
-   "q": "화제",
-   "heat": "강원타임즈 · 11/26 22:15",
-   "article": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnSmtSZktyMkViRVd4Nkp4VFVueUFqVWJLQWhYNW9uYm9KbnlfM3cwVlE1RlkzU09OWDVyOERZUjJ1Z0lWLVkxS0RZOGpXcE9LdzNkYmlWWDdoOEhvMWpn?oc=5",
+   "tag": "AI",
+   "t": "임시완 옷이 광고판으로…CJ ENM, 콘텐츠 수익화 공식 바꾼다 [엔터코노미]",
+   "q": "임시완 옷이 광고판으로 CJ ENM,",
+   "heat": "MTN 머니투데이방송 · 11/30 08:00",
+   "article": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTEt6bmlXWEhYZDJhV25jTWhSZUlOSzdfcFdkMEwxQ3hrM2VqRWtWbjRucXpyWFFyeE12VlZYcHFEU1FGS0drcFdCdFFBX0Q1WU9veko1X3lRdUVMS3I4?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -80,58 +128,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "EBS사장 최종후보자 신삼수·정성욱·추덕담",
-   "q": "EBS사장 최종후보자 신삼수 정성욱 추덕담",
-   "heat": "미디어스 · 11/28 20:21",
-   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbGFxSWRqUWMyWXc0LTRxRl9jczNaN2tRbTB3SllRbVQxRU1CREpCNjVlekpLVVFPOHdqTlAyQk5YVjRjOXo3U29jcXhEZl9Wek50VGFJNVdQeDNpa0w5Q2t5enQyc2NNWmdnVdIBcEFVX3lxTFAwY3h2YlhFTTEtdTM4THI5WmJqaFpSMHB5RW9NaHJhOE1tcVE5VGozQm44M3hZZEdyd084VEtIQXZhSFBuTzV3c2lLQXlHVVdDMmNGRGVfVHlDQlhpV3BQbTNpTU5WX0N4dVVUcUw1TUk?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "‘빅쇼트’ 마이클 버리, 시장 반등 속 포트폴리오 화제···“지금은 거의 전면 롱 포지션”",
-   "q": "빅쇼트",
-   "heat": "Benzinga · 11/26 15:56",
-   "article": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQRl9FcG1hc1FZbDV4RTJpaXl6Qk14RmRvUTNycWpBOUVvUnU3d0g1eHBiejZYeTl1MDEyOFp4eEtkX3I5ZS0xc091bFRPNVdVcmFHUV9TV3JCZUF0bDJnbDEybWpsZHJ6MnAxV0pPcXJLejZUb1ZabEJ5eWIxUmpId3BuaWZwcUZ1WnFBcEt4VGdVX09uamFEcFVMaW4taFpqbDFhU0hhOGx0dHY5SXdyQXZlMmNJVUNpOVJoYnBaRktYTHNiQnM4WjJ1N0dUc2ZaMERYVnkxb3hCZFdUWWRxRjF4bFl1U1Z3aVBKSDNNTklZaVprUGhNYUxlZWdIUndRQVhyYU53Z3N6VXp6X281NEpKLS1DaDBHT1VnLXc4cUR2SGxUemMtQmhMRHFjMy1JaVRWMVI3Rm9FcjVLOVRVUTR3T3BEbnBjUG1F?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "괴산군, ‘2026 대한민국 정부혁신 박람회’서 우수 홍보 사례 공유",
-   "q": "2026 대한민국 정부혁신 박람회",
-   "heat": "내외뉴스통신 · 11/28 11:32",
-   "article": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQYW9IYk9FQkZKaVFYa29sbElsZVZKMzQ2QW8xdXM2Nk9ocGxBWlQwVU01ajZ2UnVneXhjS1l4ODRNdTA3d1RSMGtOenRoV19pdUw3VjV6V1ZiSVZMZHo2dEpPYm0wbUlYQ3BVWTVyX1TSAXBBVV95cUxQUGFvSGJPRUJGSmlRWGtvbGxJbGVWSjM0NkFvMXVzNjZPaHBsQVpUMFVNNWo2dlJ1Z3l4Y0tZeDg0TXUwN3dUUjBrTnp0aFdfaXVMN1Y1eldWYklWTGR6NnRKT2JtMG1JWENwVVk1cl9U?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "숏폼",
-   "t": "빌보드 94%의 법칙, K팝도 뚫었다…베스티·에이티즈로 본 ‘15초 히트 공식’",
-   "q": "15초 히트 공식",
-   "heat": "뉴스엔 · 11/28 07:12",
-   "article": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSUhjczh4U1hsRU9Bd0ZWaGFmdlBrbVNUTmFONE5Icl9CUXQzUE40dXBmZG9YMnRnYklneTJEWDg1MFRLZkh6Y01WSjJGeFp3X3R4OWZtZXFRemFuX0tWVXkwaDhNM1Y5?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "‘골프 인플루언서 이번에는 해변 접수’ 케이티 시그먼드, 해변 비키니 사진 공개…팬들 \"눈부시다!\"",
-   "q": "골프 인플루언서 이번에는 해변 접수",
-   "heat": "머니투데이 · 11/28 05:51",
-   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSk9velpZaE4tblVtbEhaOHFibFdxMmp0VGw2b1Z5MmFUeXZvRjJ6Z3NUajFRNXB4WFhBb2lpOEZaclVINFZmY1RZNk9TUlpVcmpabTJhbWJjUDh2S2VKdHllaV92T1JXRTBtckNNUdIBb0FVX3lxTE5YSk9velpZaE4tblVtbEhaOHFibFdxMmp0VGw2b1Z5MmFUeXZvRjJ6Z3NUajFRNXB4WFhBb2lpOEZaclVINFZmY1RZNk9TUlpVcmpabTJhbWJjUDh2S2VKdHllaV92T1JXRTBtckNNUQ?oc=5",
+   "t": "'레전드 몸매' 치지직 김재이 실물 비주얼 공개..프로필 정보까지 (남친, 디시, 인스타)",
+   "q": "레전드 몸매",
+   "heat": "www.artivenews.co.kr · 11/28 21:28",
+   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IYmxQYmtNamdHTjNEcFJqeW15dC0yTzI4Q1czQk1XMjJ1Z0VRMFdFTGxnT19PLUlaMTd3ZVJMOW9vOE0ySl9ZdWRkSHR1SW92ZlNlMXJ3bFA2czlJSXVpa2tWcVQwWDhMWjB6VmNR?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
