@@ -1,18 +1,23 @@
 {
- "updatedAtKST": "2026-12-04 07:02",
+ "updatedAtKST": "2026-12-04 20:29",
  "trends": [
-  "유벤투스 대 사수올로",
-  "검사",
-  "삼성전기",
-  "계엄",
-  "스팸",
-  "토트넘 홋스퍼 fc",
-  "토트넘",
-  "근육",
-  "노희경",
-  "붉은사막"
+  "수원 kt 대 울산 현대모비스",
+  "문현빈",
+  "김건학",
+  "굿모닝충청",
+  "주사",
+  "김병만",
+  "사이드카",
+  "황하나",
+  "김용현",
+  "조희대 탄핵"
  ],
- "news": [],
+ "news": [
+  {
+   "title": "옛 노래는 역주행, 신곡은 반짝 전성기...숏폼의 명암 [엔터그알]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTN1AtUEl1RDNaQ1Nyb2FLbWhvN2dtdm9lVmpWY2d4SlNiVl8zdW9iX2ZNQnJsSTctczVOV1pSWGFFemxPczVZTmxKbklYUW52UTduZmdqWjVQVkxSeDN3?oc=5"
+  }
+ ],
  "hot": [
   {
    "plats": [
@@ -20,10 +25,106 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "“멤버 전원 잘생겼다 했더니” 실존 인물 아니어서 더 화제 된 AI ‘영어돌’ 정체",
-   "q": "멤버 전원 잘생겼다 했더니",
-   "heat": "스포츠경향 · 12/03 17:37",
-   "article": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8walNrSGJKVUFvRWtRUWRGUUJCZk4xd1Z3RHBxbS1tbWF4UXdyRkhQaWxqTWtmN2NxWkctYWpPcDNFWlh5Z1hJN0hiY25XaE1tVWZWY0x4ZGp1bDFWUHhoZi1nb9IBY0FVX3lxTE8walNrSGJKVUFvRWtRUWRGUUJCZk4xd1Z3RHBxbS1tbWF4UXdyRkhQaWxqTWtmN2NxWkctYWpPcDNFWlh5Z1hJN0hiY25XaE1tVWZWY0x4ZGp1bDFWUHhoZi1nbw?oc=5",
+   "t": "GPT-6.2 Astra ShellBench: 58.8%, 화제의 66.4%가 아님",
+   "q": "GPT-6.2 Astra ShellBench: 58.8%, 화제의",
+   "heat": "OrcaRouter · 12/04 19:11",
+   "article": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zS045OGJSRlAxZUdWb3VtOUJrdUFjNUI3N3N1aF9WbnhhZWQ1MzZURWxkY0N4djlwNXFqSEdsZ25pdjNlOEhJZnZrSjdUM1dZbFJuR0VvYTBUcHNqcGtlbklGQjh5TW5fWGM5WmhfbDA?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "숏폼",
+   "t": "‘재혼황후’ 감성 핫플부터 제2의 ‘교환독서’까지 천만 조회수 보장하는 글로벌 유행템 6",
+   "q": "재혼황후",
+   "heat": "캐릿 Careet · 12/04 10:03",
+   "article": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9XOTZFRXg0cXloOGNvLVIzUjhZSTVCbEZXUWZ6VmZZdnhsTHcxY1JnejZGc1BtWGJQU2lENXdFVU0?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "GTA 6를 60프레임으로 즐기는 법 화제",
+   "q": "GTA 6를 60프레임으로 즐기는 법",
+   "heat": "시사매거진 · 12/04 07:27",
+   "article": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5bEZmc1lITTZfYXJsWENCVDlnck5saGhDNGlJSkluYVBnNkJnWV9YZ19kWm1KbUxQS0ExdWhtRTdXNkpCZmNNYmZpNU9mMXc5SVZxWGdfUzlUTG92Tnl3OE5CZ0Vhc0FNSlVHQVUzM2dKbVVQNGhTYk1Pdw?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "“거제 야호!” 한마디가 이 정도일 줄이야…이번엔 원이 이름 딴 길 생기나",
+   "q": "거제 야호!",
+   "heat": "서울경제 · 12/04 16:55",
+   "article": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1TjFPYnNlTHdzSnI1NEhiZHJYN3N2QktvY25kV0VwLTI1ZUVGaTJrOERlbXhMeXpwMVI4YUF3ekFrLXY0S05zTHV0U1JpaFRBenfSAVNBVV95cUxPdEJmRFJGUERXb3ljUDVrbmJ1LU90dUplYWJMUG1GWTREdUMxVVZfLWVQbUlpRlBWcjh5cE1OTElQUmh5Y2tOY3hyRjZGR2xSRmNxOA?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "스트리밍·숏폼 타고 옛 노래 역주행하고 있어요!",
+   "q": "스트리밍 숏폼 타고 옛 노래",
+   "heat": "조선일보 · 12/04 15:07",
+   "article": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnpVMlduVURaMWp1VzZvWThmNjdYdFBkNS1DSW4xOGVpTkN0YmJuLVVSVmNPUjBGRW1IZ3QtSVNJY0FRbm1FZVFaRFllWElCdWNLTnFQZFNTdmVGOGhTNXZPMThTUmlsZUtab1drU1FYMUROT2lwU1Ffc3ZVNjN1ZkZMQVA4d3I1bDhRTFhXNVd4cVhZ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "옛 노래는 역주행, 신곡은 반짝 전성기...숏폼의 명암 [엔터그알]",
+   "q": "옛 노래는 역주행, 신곡은 반짝",
+   "heat": "MTN 머니투데이방송 · 12/04 14:00",
+   "article": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTN1AtUEl1RDNaQ1Nyb2FLbWhvN2dtdm9lVmpWY2d4SlNiVl8zdW9iX2ZNQnJsSTctczVOV1pSWGFFemxPczVZTmxKbklYUW52UTduZmdqWjVQVkxSeDN3?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "“변명 하자면 사실은”…‘지하철 독서 목격담’ 갓세븐 박진영이 밝힌 진실",
+   "q": "변명 하자면 사실은",
+   "heat": "매일경제 · 12/04 07:28",
+   "article": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QQ2U5LTk0bWhKYlB0ZGFGWlkwZGVGU1MxREZ0Sy10aWJxbFFBNEZieVVKQmhXWjl1MXotMENiRnFIcmNwN0E?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "경북 스토리, AI 드라마로 탄생",
+   "q": "경북 스토리, AI 드라마로 탄생",
+   "heat": "데일리대구경북뉴스 · 12/04 14:34",
+   "article": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00dXlxbnhmN2VMQWlOamw3TFZaZ2lHaFRqLVFyend0aUtRaWpUd19ELXh6R3hIUHNzV3hOaTJXdXBsWHNJM1hCMnFBejBHUzhhRlR4bUlxUV94RDZHZF9yYllXQjJIZw?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "[AI프리뷰] 4일 KOVO 대전 삼성화재-KB손해보험전, 호키·왕빈 쌍포 vs 아히·보이 새 조합",
+   "q": "AI프리뷰 4일 KOVO 대전 삼성화재-KB손해보험전,",
+   "heat": "네이트 · 12/04 09:07",
+   "article": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BVkRhTGs0cTNPMDEtX0huZFk0N0kxMjFXNzQwSFo5YmlodkkxeXBDQklIYkVYQmZmbVlDcnNpLUVMeUV0RURJeTFGcHlSZ1lPQ0Iyc0VfZktSUW03Y1pVNVZDbkUxOXJUZW5obDhEQjdxZ1N4elo1cg?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -36,102 +137,6 @@
    "q": "‘나도 할 수 있다",
    "heat": "미디어생활 · 12/02 02:19",
    "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BSzlBRDdqdS0wRWY1TkgxcFUtU2JiVklXTWFUcjZFSk1INy1xb1dzc1RGUnpBWjZsb2JLaDlmUVZGSkdoeWNBdG5sMENZUHY0WkVNcGk5dTNtS1BKcy1JYVp5M01fbUs2dExFaGJjYw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "대전시교육청, AI 홍보 콘텐츠로 교육부장관 표창… 시·도교육청 중 유일",
-   "q": "대전시교육청, AI 홍보 콘텐츠로 교육부장관",
-   "heat": "뉴데일리 충청세종 · 12/03 18:53",
-   "article": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCS3N3YUowMnBwS0NwWmM1NG1PUWpOTXpxUVptZlE4TjZCd0Q0T1JmUzZiUlUwUWhOLW1rd1VSRF9BeTFSbThoekFRbE5xVExpbHZCZVRpc2ZWZ0FYcWEwcUFqSFhLUm02QVJVbEw0RWZqTHJCZ1pDb2Vjc2ZEenfSAX9BVV95cUxQQktzd2FKMDJwcEtDcFpjNTRtT1FqTk16cVFabWZROE42QndENE9SZlM2YlJVMFFoTi1ta3dVUkRfQXkxUm04aHpBUWxOcVRMaWx2QmVUaXNmVmdBWHFhMHFBakhYS1JtNkFSVWxMNEVmakxyQmdaQ29lY3NmRHp3?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "피티코리아, 2026 대한민국광고대상 캠페인 전략 부문 ‘동상’ 수상",
-   "q": "동상",
-   "heat": "데이터넷 · 12/03 18:04",
-   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVVhrYXNBcWZ5Nk9Bb254ZnhXYTZTSHJGYi11c1NXa2xuZUJGTlo5LXh2Qlo3N0FOYjU1WEhJY3JNT0lpUDczbDlRYVlKSk9FUTRYYlJrYTRCNEtSNkFqbFNkUGc2Y25QMzZYbQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "아이브 레이, 개인 틱톡 채널 오픈",
-   "q": "아이브 레이, 개인 틱톡 채널",
-   "heat": "스포츠경향 · 12/02 17:42",
-   "article": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kQllTSENuNm0wSzFWSGNJTk5iRmxXM3dRcDk3TTctUDRfa0lQdUxYVC1vdlZGcWR4RWdlR0xuQWs1eUpzeERfQ1NrN01DdjM2LUI0cmZ2SnhMakVRX2fSAWNBVV95cUxONGIzbFcySG5JVEd1bjBRak1qNXZocmdhOFAxMjFnWVdXb3NyOUFOY0hPZVZXMTFMb0paaVF2b0JvQ3hkY3Ntek1hOER1UE1WWXFaVnlLREFFbGJ0MnIyZlV3NEE?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "챌린지",
-   "t": "‘폭주기니’ 아이브 레이, 개인 틱톡 오픈하자마자 100만 돌파",
-   "q": "폭주기니",
-   "heat": "뉴스엔 · 12/02 16:04",
-   "article": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VaUNObHVxa05sMEdWM3hObzlyQThjRmtZRnc2WjFFc1JBYkQwMmZpODY3eldadGlJbEVPeFpRQU9ZVFpmZXMxdHRhZ0hqNnVzSXZ5X2U5UXJYOFo0QzNsV0I1TWR3eVlD?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "챌린지",
-   "t": "아이브 레이, 개인 틱톡 채널 개설",
-   "q": "아이브 레이, 개인 틱톡 채널",
-   "heat": "bnt뉴스 · 12/02 15:02",
-   "article": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lWTF0cU5GV3ZVb1R5YXdscHNqbVFDZGpEX2lfMUxTRFZCdXVfT01nT2ZNTkE5b2R5Q1lFSGRlYkNXYUc4bmQwdDJ4RTRwOWdYQTM3ektKVWw3QVRJWXJfY3RFcXU?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "메타, AI 라벨 안 붙이면 추천서 퇴출…반복 위반 땐 계정 전체 제재",
-   "q": "메타, AI 라벨 안 붙이면",
-   "heat": "디지털투데이 · 12/03 11:47",
-   "article": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DVDNNMEJ6cFdzLTIyamF3NWd2VEwxT0NnemNrN2dhb0tnSEhKQnhVT09jM2Rhc2FTNUtPeUM4Y0hEbUxTaWVsNm51S21BZHh3b3MxSDF1NXhiV1dUaVhucUZUUEtrQ3RjdlJGR1JRdTBzeTA?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "원주시, ‘B급 감성’ 홍보 쇼트폼 영상…딱딱함 ‘NO’ 재미·메시지 ‘YES’",
-   "q": "B급 감성",
-   "heat": "쿠키뉴스 · 12/02 10:54",
-   "article": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UYlZEY2JjSXIyc3ZObXNMTkp5WFhaRWxqZ3FBUkFaX3E0WW5waE5tMVdVTVptVzhEWnpKZzR4NDFKclVlYW5QcGIwOExZQTBiWE1GdEFyRFg1TXZhMnNrMXhSYw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "“꿈꾸던 어른이 되었나요?”라는 노래에 ‘뭉클’ … ‘AI 예술’ 어디까지 발전할까",
-   "q": "꿈꾸던 어른이 되었나요?",
-   "heat": "매일경제 · 12/03 04:50",
-   "article": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMHl4bU5FTkpXQk5LNUd4bjZhT1FudEpVN0RnWi04b0pBRkdlMS1UeWdsRExJbW5aOGNON1Q0MUxQN01BSWpRSEFsT1Rmc0gtUjB4ZQ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
