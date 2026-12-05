@@ -1,16 +1,16 @@
 {
- "updatedAtKST": "2026-12-04 20:29",
+ "updatedAtKST": "2026-12-05 13:11",
  "trends": [
-  "수원 kt 대 울산 현대모비스",
-  "문현빈",
-  "김건학",
-  "굿모닝충청",
-  "주사",
-  "김병만",
-  "사이드카",
-  "황하나",
-  "김용현",
-  "조희대 탄핵"
+  "블리자드 엔터테인먼트",
+  "어머니",
+  "전북특별자치도교육청",
+  "이삭토스트",
+  "오경미",
+  "이찬원",
+  "보이스 피싱",
+  "부산 날씨",
+  "로봇",
+  "삼성바이오로직스"
  ],
  "news": [
   {
@@ -73,6 +73,18 @@
     "threads"
    ],
    "tag": "밈",
+   "t": "박진영, 목격담에 결국 해명했다…보여주기 의혹에 \"책 잘 읽지 않아\" ('유퀴즈')",
+   "q": "책 잘 읽지 않아",
+   "heat": "텐아시아 · 12/04 16:35",
+   "article": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sYldoS0ZBaGFtNVc1U2N4b2ExcXFCSjl3YUV1ZEFEcTQ4Zkw4a3llcEVjc1dfTUtoazJpRHZkUHdCa3dhWmtuemdqRExLd3BtQXFnLUVxdXdJVjg?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
    "t": "스트리밍·숏폼 타고 옛 노래 역주행하고 있어요!",
    "q": "스트리밍 숏폼 타고 옛 노래",
    "heat": "조선일보 · 12/04 15:07",
@@ -94,13 +106,13 @@
   {
    "plats": [
     "x",
-    "threads"
+    "reels"
    ],
-   "tag": "밈",
-   "t": "“변명 하자면 사실은”…‘지하철 독서 목격담’ 갓세븐 박진영이 밝힌 진실",
-   "q": "변명 하자면 사실은",
-   "heat": "매일경제 · 12/04 07:28",
-   "article": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QQ2U5LTk0bWhKYlB0ZGFGWlkwZGVGU1MxREZ0Sy10aWJxbFFBNEZieVVKQmhXWjl1MXotMENiRnFIcmNwN0E?oc=5",
+   "tag": "AI",
+   "t": "\"AI로 만든 실사인데 진짜인 척?\"…이런 영상 인스타 추천 안 뜬다",
+   "q": "AI로 만든 실사인데 진짜인 척?",
+   "heat": "뉴시스 · 12/05 08:00",
+   "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ybDYya1lSYkhITTVuU1pqYlNUY2laQkJJSzhXV2pXSzFONU4wY1NrUllDS2xtUWxDb2FOS3lmSTFVSGZrZG0tTm9vWG1DSWF6NzlHWmVfMk01NXRyOTNoN9IBeEFVX3lxTE5pcmJhemNqY0F2eFFpQmJMVzJBV3QtYVJ2UXF2NWx4aGVLSTUzcmVtekJxYlM2bG1nQXRCZzlxcEw3c3N5UmtUMkMteWFGZS1LX3h2WWQwVjhudS1XWmFsOTlEdlREeUYzRzVBTDg0OC1vWFI5cGZvaQ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -125,18 +137,6 @@
    "q": "AI프리뷰 4일 KOVO 대전 삼성화재-KB손해보험전,",
    "heat": "네이트 · 12/04 09:07",
    "article": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BVkRhTGs0cTNPMDEtX0huZFk0N0kxMjFXNzQwSFo5YmlodkkxeXBDQklIYkVYQmZmbVlDcnNpLUVMeUV0RURJeTFGcHlSZ1lPQ0Iyc0VfZktSUW03Y1pVNVZDbkUxOXJUZW5obDhEQjdxZ1N4elo1cg?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "[화제의 인물] “‘나도 할 수 있다’는 마음으로”",
-   "q": "‘나도 할 수 있다",
-   "heat": "미디어생활 · 12/02 02:19",
-   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BSzlBRDdqdS0wRWY1TkgxcFUtU2JiVklXTWFUcjZFSk1INy1xb1dzc1RGUnpBWjZsb2JLaDlmUVZGSkdoeWNBdG5sMENZUHY0WkVNcGk5dTNtS1BKcy1JYVp5M01fbUs2dExFaGJjYw?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
