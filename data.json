@@ -1,16 +1,16 @@
 {
- "updatedAtKST": "2026-12-05 13:11",
+ "updatedAtKST": "2026-12-06 12:46",
  "trends": [
-  "블리자드 엔터테인먼트",
-  "어머니",
-  "전북특별자치도교육청",
-  "이삭토스트",
-  "오경미",
-  "이찬원",
-  "보이스 피싱",
-  "부산 날씨",
-  "로봇",
-  "삼성바이오로직스"
+  "기말고사",
+  "방탄소년단",
+  "the hunger games: sunrise on the reaping",
+  "육아휴직",
+  "남대문시장",
+  "은마아파트",
+  "디트로이트 대 보스턴",
+  "성과급",
+  "kf-21 보라매",
+  "뉴잉글랜드 대 콜럼버스 크루"
  ],
  "news": [
   {
@@ -19,6 +19,30 @@
   }
  ],
  "hot": [
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "아이쇼스피드, 아시아 투어 앞두고 상하이서 중국 밈 춤 3종 연달아 선보여 화제",
+   "q": "아이쇼스피드, 아시아 투어 앞두고 상하이서",
+   "heat": "위키트리 · 12/06 12:05",
+   "article": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YelJNUmhRdlp2Y3VfN0N4LXRBSE9HVktFY19Idnd5R2k2NjZULW5hYmx3Uno3eG5wYTRoUlAtOF9HQ1dNYy12WmN6UEVIbVZVZVE1emFR?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "이민주 소장, '버핏 인터뷰한 기자가 잊지 못하는 것' 화제.. 단 하루만에 조회수 26만회",
+   "q": "버핏 인터뷰한 기자가 잊지 못하는 것",
+   "heat": "더밸류뉴스 · 12/05 22:49",
+   "article": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vN0hqci11a05zZHZpeE5qcXBmSUxuMm1ZOWdjeFNKbF96ZzRaR3lHQ01jV21lTzlidDB4RUdUcFpNTUxtV2R3OHJTMnNOaFROdml3?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
@@ -49,10 +73,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "GTA 6를 60프레임으로 즐기는 법 화제",
-   "q": "GTA 6를 60프레임으로 즐기는 법",
-   "heat": "시사매거진 · 12/04 07:27",
-   "article": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5bEZmc1lITTZfYXJsWENCVDlnck5saGhDNGlJSkluYVBnNkJnWV9YZ19kWm1KbUxQS0ExdWhtRTdXNkpCZmNNYmZpNU9mMXc5SVZxWGdfUzlUTG92Tnl3OE5CZ0Vhc0FNSlVHQVUzM2dKbVVQNGhTYk1Pdw?oc=5",
+   "t": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
+   "q": "AI 아이돌",
+   "heat": "연합뉴스 · 12/06 07:55",
+   "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeU1KNnpyTFZQQ2ZIbUw0WC1STE9zMzR6c3F4aEt6WUotWlpZRkRPQmlKeDhTd2ZKX2FpOG51d1MzTFFPZU9HN3NjVGFveGdwWWY5Smo3MmFlaXhWZVZ1b9IBYEFVX3lxTE9HeU1KNnpyTFZQQ2ZIbUw0WC1STE9zMzR6c3F4aEt6WUotWlpZRkRPQmlKeDhTd2ZKX2FpOG51d1MzTFFPZU9HN3NjVGFveGdwWWY5Smo3MmFlaXhWZVZ1bw?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -97,10 +121,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "옛 노래는 역주행, 신곡은 반짝 전성기...숏폼의 명암 [엔터그알]",
-   "q": "옛 노래는 역주행, 신곡은 반짝",
-   "heat": "MTN 머니투데이방송 · 12/04 14:00",
-   "article": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTN1AtUEl1RDNaQ1Nyb2FLbWhvN2dtdm9lVmpWY2d4SlNiVl8zdW9iX2ZNQnJsSTctczVOV1pSWGFFemxPczVZTmxKbklYUW52UTduZmdqWjVQVkxSeDN3?oc=5",
+   "t": "알바생 영상에 500만원 쏜 이삭토스트…\"사람 좋으면 남는다\"",
+   "q": "사람 좋으면 남는다",
+   "heat": "동행일보 · 12/05 13:33",
+   "article": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kRnhMUXJDeE43dVBjY1FlZkFrc29RN1Y3TWZWakNWcl9lMkxpSkxpamVmN0xmYkNMd3ZjQWd6MEo4UU03UjI1X1J1M2NUYUx2NjEtTlY1NDhiS2IzY2l4a3lnRXZQeXRs?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -113,30 +137,6 @@
    "q": "AI로 만든 실사인데 진짜인 척?",
    "heat": "뉴시스 · 12/05 08:00",
    "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ybDYya1lSYkhITTVuU1pqYlNUY2laQkJJSzhXV2pXSzFONU4wY1NrUllDS2xtUWxDb2FOS3lmSTFVSGZrZG0tTm9vWG1DSWF6NzlHWmVfMk01NXRyOTNoN9IBeEFVX3lxTE5pcmJhemNqY0F2eFFpQmJMVzJBV3QtYVJ2UXF2NWx4aGVLSTUzcmVtekJxYlM2bG1nQXRCZzlxcEw3c3N5UmtUMkMteWFGZS1LX3h2WWQwVjhudS1XWmFsOTlEdlREeUYzRzVBTDg0OC1vWFI5cGZvaQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "경북 스토리, AI 드라마로 탄생",
-   "q": "경북 스토리, AI 드라마로 탄생",
-   "heat": "데일리대구경북뉴스 · 12/04 14:34",
-   "article": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00dXlxbnhmN2VMQWlOamw3TFZaZ2lHaFRqLVFyend0aUtRaWpUd19ELXh6R3hIUHNzV3hOaTJXdXBsWHNJM1hCMnFBejBHUzhhRlR4bUlxUV94RDZHZF9yYllXQjJIZw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "[AI프리뷰] 4일 KOVO 대전 삼성화재-KB손해보험전, 호키·왕빈 쌍포 vs 아히·보이 새 조합",
-   "q": "AI프리뷰 4일 KOVO 대전 삼성화재-KB손해보험전,",
-   "heat": "네이트 · 12/04 09:07",
-   "article": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BVkRhTGs0cTNPMDEtX0huZFk0N0kxMjFXNzQwSFo5YmlodkkxeXBDQklIYkVYQmZmbVlDcnNpLUVMeUV0RURJeTFGcHlSZ1lPQ0Iyc0VfZktSUW03Y1pVNVZDbkUxOXJUZW5obDhEQjdxZ1N4elo1cg?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
