@@ -1,29 +1,113 @@
 {
- "updatedAtKST": "2026-12-18 11:01",
+ "updatedAtKST": "2026-12-19 11:02",
  "trends": [
-  "오늘의운세",
-  "쵸비",
-  "감사",
-  "산타",
-  "항공대",
-  "현대차",
-  "anthropic",
-  "해약환급금",
-  "분리수거",
-  "필라데피아 대 댈러스"
+  "굿파트너",
+  "울산광역시",
+  "김영란",
+  "오타니 쇼헤이",
+  "강성형",
+  "조갑제",
+  "설인아",
+  "새마을금고",
+  "전북특별자치도교육청",
+  "박기량"
  ],
  "news": [],
  "hot": [
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "챌린지",
+   "t": "베스티, 데뷔 13년 만에… ‘연애의 조건’으로 음악방송 첫 1위",
+   "q": "연애의 조건",
+   "heat": "Chosunbiz · 12/19 09:59",
+   "article": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjZwdTdpWWwyRE5pNlJveDRhdG1FaWdrYXdsQVQ2MTRKcGlqOWhKZFRnWGdMRExpQzFyeXduWGdjbUhSekZWR05sd0FZbDVWdnJvd2gxVW9kRFQ5UzAxY3pQRDQyNWNrSklTMVgycmlHNVFVTE9idlA4c0htRno5UWZHUG03M0Fuemg0MTZoWUh1SUXSAacBQVVfeXFMTWJuNkFManhhZl8zWkY1elI5aHFZZnQzak9hdEVNSmJaNVJpak1CU3BEZHNJZS1ncmxacGJkQ2hONTVlbnMzQTN4RkRqYmlWTUVsWFNFc3NVLWNzMVRudzhTSDBRQXFIUUN5REg3QThLN2NCc3hDRmRUMjcxbk5qaHhqanFOR2VtOXN5eGY2M0x0TmkzLUdpWmdpQ0RwbnN1b0UySXlxZ2c?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "주차 빌런 고민 글, 추천 401개로 보배드림 화제",
+   "q": "주차 빌런 고민 글, 추천",
+   "heat": "시사매거진 · 12/19 09:43",
+   "article": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TUldxNm9RSmwtV2NTRGpEeXhkMG5ySGhmRTFyTjVZR193S1pjQ21OZkh2ZDBrRGJmUHdEQ1J0VGtZWk5GTUU1Q19VLXd4eEZDclZsMmFETHNzNkg5RTdJQW82M3dTbFFKSFNqeWRMS3NmaTVadF9TNlhiZw?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "[게임 풍향계] 범죄와 폭주전의 ‘GTA 6’ 게임서 법을 준수하는 챌린지 화제",
+   "q": "GTA 6",
+   "heat": "https://www.climatepol.com/ · 12/18 14:26",
+   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wbmp1cHlSM3duZXlBTEM5el9nTjdhSjlBdXRzZk80OWdsVUEyY1lDT2RHWjRvd3R2bmdvWDJXVUNVcVlUNzlMZHoxSEFNbzg4Unh6LXFwMUc5V1RlSFVRc2JpZVpCRlFXQU53Zg?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "쿠팡플레이, ‘SNL 코리아’ 시즌8으로 예능 부문 2관왕…폭발적 화제성 입증",
+   "q": "SNL 코리아",
+   "heat": "비즈월드 · 12/18 13:24",
+   "article": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuWldJQTByR2V5SnpfT21BT25NbzBLLUYwRF9xb2RvSnB4UU9OUGU0RkF0NHpvNF92UVVHVEgtWDFqbVFpb1NPQXFmbDh3WlAzMUlFUlVNZXRhS2dscDR5SnBwZXUzZl9JcFE?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "경복궁서 무슬림 집단 기도?…SNS 화제 사진, 알고 보니 ’AI 조작’",
+   "q": "경복궁서 무슬림 집단 기도? SNS",
+   "heat": "연합뉴스TV · 12/18 11:35",
+   "article": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xamNCYmxYTjJaWlNjbWZMZEFMNVJpeVhBRzg1N0hoSWo5cWt5WDNkTkN5Zkk0V0JoQmlJNElaY0VYUmFrTThCaEtzUExYTEowUDVjM2tiRDZ1NHJEei1VUzVCYlRaQm8?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
     "threads"
    ],
    "tag": "밈",
-   "t": "“그런 남자 여기 있잖아”…투어스 ‘연애의 조건’ 열풍 이유는",
-   "q": "그런 남자 여기 있잖아",
-   "heat": "스포츠월드 · 12/16 08:51",
-   "article": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xak1IUWl3NDBPTVdkRlJLX1NhblY5a2t2U3d3a0xSdkZzd09FOURuM18xNW93cVRRZU04ZFo5R3Y3c1dNN3RKMld6T2RsTUlXaU56elB5N1V6UktjVkNLd2Fn?oc=5",
+   "t": "광둥식 새우 요리, 건강에 좋은 버블티 등 다양한 트렌드가 소셜 미디어를 강타하고 있습니다.",
+   "q": "광둥식 새우 요리, 건강에 좋은",
+   "heat": "Vietnam.vn · 12/19 10:29",
+   "article": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHdiM1g5ck5HMFU0ZDZHNTJ6eWVLdVRZRkY5bkhubXZGckYzX0lENG5IbjNCYkNYMkZlc0toTHFmRXpUNHMwQWExOUxVTlZzRU1HbF96eVI5T2hTTURpdVJLT04wbjFYUXFsWGlJZ21PVDlrWWdZSFlIdFlWdGxjV0dLT0RxbDZnajNQMjBrcVlPUUV4MlltM3NPRUtYam5ueVFQXw?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "'카트라이더' 상식 뒤집은 AI 주행 혁명...유튜브 콘텐츠 인기몰이",
+   "q": "카트라이더",
+   "heat": "플레이포럼 · 12/17 17:47",
+   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aajRQc1hGOWkzQndyaF9BUy0xQlZaZDkyN1ZBMGVRSDZURUNkMWxicmg0dDlzbmJTQWxhbWdIS0NQbS1rRWxJLUV3TEtqTDk5R3lrVVBGd09kdE9DWGJqcjdWY3cyT0FIclpNLQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "Muse Video 2: 화제의 디즈니 스타일 우화가 보여주는 것",
+   "q": "Muse Video 2: 화제의 디즈니",
+   "heat": "OrcaRouter · 12/17 17:31",
+   "article": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBM0ZJeXJZRVVXV0lpVDRmVVdKb3NTZEpLeklqYW93cWN0VENhN0NnRllkZmxiQkMtWDUzSkltdThpWXRtNUFvZkhIV0pNWVpLd1YyNkRCdnBiUnhlSEhzdHYyY21DYXVwVGJ5aFl1OFQ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -48,54 +132,6 @@
    "q": "자취 경험 없는 금수저설",
    "heat": "뉴시스 · 12/17 09:54",
    "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqbmpvVkVwVVd2ZUY1eXJHZnNYWE15UE1vUzM5QzJMZmxMT2lUM2UzSGhkZWVKODNWNEwwNlBBZHRlQ0dhZTFwWWpjV0tlTF9laUNxTTBEdXpfQzRKaEl3WtIBeEFVX3lxTE95RGR6Q3BhcDNuYks3SVB1WEFiWlJNTlQ5dTMtamZibWFyWmRmelM2S2wtaHdxYkIzTGMxX1NfM2I4c09lYWRJYXl4Z2lleWNubl9MT2ItSmRjcVk4YkxqZHJkdkJ3OHRWbDAybjAxbHZPQXVfRDJlYg?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "챌린지",
-   "t": "음악시장 파고든 AI, 흥행 이면의 딜레마",
-   "q": "음악시장 파고든 AI, 흥행 이면의",
-   "heat": "스포츠Q · 12/16 16:59",
-   "article": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aaC1jNGpiSVNIQ28tbUh2WkFoQkhfWVZRcm1nZlpMc1F0WHhjX1dHdWxjWnBmUXBadk5hSkVmOTlnenVJNmdhOER3Mk5HUmVRWnFFYlB2bHZ6ZF96TURHS18tTE9mMDhvd1E?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "챌린지",
-   "t": "\"그런 남자 여기 있잖아\" 투어스 무대로 또 터졌다…베스티 '연애의 조건' 반년째 역주행 [가요 뷰]",
-   "q": "그런 남자 여기 있잖아",
-   "heat": "데일리안 · 12/16 14:02",
-   "article": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zM2thQUtXUHM1QnZwZmRDYXlLalF5OUEycWdvUDU5T1NOVEZfZ2ZWNHZRMWhkMUNRTm5kdHlXRHQ4VFluTElKQWU0NmZKbVczQnVwUw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "개사·슈트핏·안경…투어스 '연애의 조건' 어떻게 탄생했나",
-   "q": "연애의 조건",
-   "heat": "한국경제 · 12/16 10:07",
-   "article": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2RjJ5YTVXenptbTNoOFdOX29aaEl1ZHVSMTVQNlFseEh3QnlzSTRZUzlyQmtocXNLYnI3ZDBwVS02ZXQwclRQbTVTV3U1ZHBkTnJ6YlJheks1QQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "챌린지",
-   "t": "[핌 포커스] 겨울만 되면 차트 역주행…'첫 눈'부터 '올 아이 원트'까지, 시즌송의 저력",
-   "q": "첫 눈",
-   "heat": "뉴스핌 · 12/16 05:02",
-   "article": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42ZUxCbUhWT0h2ZGcwWm5GY3dtNlVNU3RKXzBUQ2ZnaVZjM1N2WG00TjYwNElFQ2ltRjljUE1na0Y1dW0wbE13YVZQUDc5a1M2R3lvMDhRMTdRU0pN?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
