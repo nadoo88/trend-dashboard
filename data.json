@@ -1,19 +1,55 @@
 {
- "updatedAtKST": "2026-12-20 10:46",
+ "updatedAtKST": "2026-12-21 10:56",
  "trends": [
-  "김예건",
-  "윤석화",
-  "아틀레티코 마드리드",
-  "키움 히어로즈",
-  "lg에너지솔루션",
-  "김길리",
-  "경마",
-  "도경완",
-  "nfl",
-  "편의점"
+  "조원태",
+  "제네시스 gv90",
+  "이진우",
+  "총학생회",
+  "한국산업인력공단",
+  "인벤",
+  "인터엑스",
+  "안랩",
+  "민생지원금",
+  "중국"
  ],
  "news": [],
  "hot": [
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "이삭토스트 ‘이순채’급 화제성, 우리 브랜드도 가능할까? 이주의 일잘한 브랜드 4",
+   "q": "이순채",
+   "heat": "캐릿 Careet · 12/21 10:03",
+   "article": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Rc2xWaU1zZGhhS1JBQW8tWGVLazA0NW1Fb1Y2aHBBd3k2Q010eFE2eXpSdFh0eHZoeEdYdjBKQ3g?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "숏폼",
+   "t": "틱톡·릴스 합산 59만 건… 베스티, ‘땡큐 베리 머치’로 연쇄 역주행 돌풍",
+   "q": "땡큐 베리 머치",
+   "heat": "스포츠동아 · 12/21 08:32",
+   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95VHhhUFVLeGJQN1IwM2xVNjhvOEZXdFF1U0d6WkszRkhwaS1OdHlNMTVkQm83dVFleHdwcG5vUHhIUWhuRmppdzR2bXVqM1V1T3dCbGVWWHA3UFEyT1VRVk1GdC1GaHQwdXc0cWJB?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "송혜교·공유 '천천히 강렬하게' 파트2 하룻밤 베드신 화제",
+   "q": "천천히 강렬하게",
+   "heat": "AMEET MEDIA · 12/20 23:30",
+   "article": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xTlFXZ3BBeF9mTzB3TG9GZERPQWhOdFhWOGtqWkNIdE5fVE1Vb202ZTdiR0FXS2RzTTJOZTRGVEpRc1Ffa0JZYUo1Nnc5Tjk1dFZFWFR4dkZXaXA1X041c3JyRmc0MzBDSjNpOG42N1htdmtDQ0Nz?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
@@ -44,6 +80,18 @@
     "reels"
    ],
    "tag": "AI",
+   "t": "AI 브리핑이 안 뜨는 이유, 검색어만 바꿔도 해결될까?",
+   "q": "AI 브리핑이 안 뜨는 이유,",
+   "heat": "오픈애즈 · 12/21 08:02",
+   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zbEdSYWlzalozcXJBeWJQd1kyel9ObmtHZDdJaTRWRW1qWExSWG9ya0lUTmRHWUI3ZFNUZDVpNm5hd3J4dlJuWGNWVGlWTXZsUWV1eC1WRkRDc3ZKdlhfdjE5VThUZWJrRV9hOEhR?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
    "t": "[게임 풍향계] 범죄와 폭주전의 ‘GTA 6’ 게임서 법을 준수하는 챌린지 화제",
    "q": "GTA 6",
    "heat": "https://www.climatepol.com/ · 12/18 14:26",
@@ -53,13 +101,13 @@
   {
    "plats": [
     "x",
-    "reels"
+    "threads"
    ],
-   "tag": "AI",
-   "t": "쿠팡플레이, ‘SNL 코리아’ 시즌8으로 예능 부문 2관왕…폭발적 화제성 입증",
-   "q": "SNL 코리아",
-   "heat": "비즈월드 · 12/18 13:24",
-   "article": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuWldJQTByR2V5SnpfT21BT25NbzBLLUYwRF9xb2RvSnB4UU9OUGU0RkF0NHpvNF92UVVHVEgtWDFqbVFpb1NPQXFmbDh3WlAzMUlFUlVNZXRhS2dscDR5SnBwZXUzZl9JcFE?oc=5",
+   "tag": "밈",
+   "t": "강동원 베스티 화답 강동원 등판에 해령 감동",
+   "q": "강동원 베스티 화답 강동원 등판에",
+   "heat": "판다랭크 · 12/19 14:00",
+   "article": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbDJkR2JKdjdYU2VJLWY5bGl5SGVaMjV6QTFPU1dZdG1VSXlteVk3eWJaVDJOUG9qZC1sWmZSLWlXdkhmR3dMMWdxT3VGNm1mUW52M0F4ZXN5QW1oTVl0UFpLbHJ1Zw?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -84,54 +132,6 @@
    "q": "광둥식 새우 요리, 건강에 좋은",
    "heat": "Vietnam.vn · 12/19 10:29",
    "article": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHdiM1g5ck5HMFU0ZDZHNTJ6eWVLdVRZRkY5bkhubXZGckYzX0lENG5IbjNCYkNYMkZlc0toTHFmRXpUNHMwQWExOUxVTlZzRU1HbF96eVI5T2hTTURpdVJLT04wbjFYUXFsWGlJZ21PVDlrWWdZSFlIdFlWdGxjV0dLT0RxbDZnajNQMjBrcVlPUUV4MlltM3NPRUtYam5ueVFQXw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "치지직 출범 3주년, 내년 오리지널 콘텐츠 강화",
-   "q": "치지직 출범 3주년, 내년 오리지널",
-   "heat": "시사매거진 · 12/20 07:23",
-   "article": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5ZzNFaVgzalZmZUFrRTJDeHhuNG9odnBlSVB5X1Vfdm82dlA1eU1kN2xjamQ3WDRaTnBwRnIxMG1BQ0JjaGR0MUNDLVAzRU12d0pUamRDZ21OdkEwZGszZ1ZXNkstUkJZQ2E0U1hfQ0pTN0pBN2lxNXRWTQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "AI '동료'와 대대적인 개선, '로스트아크' 2부 '신들의 전쟁'",
-   "q": "동료",
-   "heat": "Howl.link · 12/19 22:53",
-   "article": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5LR3BhTkZNcDFGX3JwdUFaRWo5QzV1Zkp1cG5BNlZjN3ZwdlQzNndhbnE4NVN4M2dsWURv?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "'카트라이더' 상식 뒤집은 AI 주행 혁명...유튜브 콘텐츠 인기몰이",
-   "q": "카트라이더",
-   "heat": "플레이포럼 · 12/17 17:47",
-   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aajRQc1hGOWkzQndyaF9BUy0xQlZaZDkyN1ZBMGVRSDZURUNkMWxicmg0dDlzbmJTQWxhbWdIS0NQbS1rRWxJLUV3TEtqTDk5R3lrVVBGd09kdE9DWGJqcjdWY3cyT0FIclpNLQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "“사실”…에픽 COO 보겔의 AI 오픈월드 3~4개월 주장에 스위니도 동조한 이유",
-   "q": "사실",
-   "heat": "https://www.diarypoint.com/ · 12/19 01:19",
-   "article": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GdW0tdkk4TnU1TnZvVHpuYWx1MkRMZmRFZGVZR1JJT29pbms5VmZsYzBobzRkdmVjOTI2anJ3QTFZNWZwSV9tTGkyZnFCODZQdzQ5WGZ4ZFdkSllCcW5tWUZmaXl4U0N0WVdJ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
