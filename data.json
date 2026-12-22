@@ -1,29 +1,89 @@
 {
- "updatedAtKST": "2026-12-21 10:56",
+ "updatedAtKST": "2026-12-22 12:45",
  "trends": [
-  "조원태",
-  "제네시스 gv90",
-  "이진우",
-  "총학생회",
-  "한국산업인력공단",
-  "인벤",
-  "인터엑스",
-  "안랩",
-  "민생지원금",
-  "중국"
+  "유품 정리",
+  "국무회의",
+  "축구 감독",
+  "강원 fc",
+  "경기도",
+  "대구신문",
+  "박군",
+  "박보검",
+  "로렌젠",
+  "대상포진백신"
  ],
  "news": [],
  "hot": [
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "챌린지",
+   "t": "음원 스트리밍 시대는 갔다…AI 리믹스·숏폼 챌린지로 진화하는 음악 앱 [가요 뷰]",
+   "q": "음원 스트리밍 시대는 갔다 AI",
+   "heat": "데일리안 · 12/22 11:00",
+   "article": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WWM4RDdrTUxSNWt4SjhESi1kTElKcXU5ZUNXMV9IOTRnWHQ0NkVVN1EtZFZWQjRwdkJON3FkSF9OcEZmRTZfazV0WXZlVnJkRHc3Ug?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "챌린지",
+   "t": "대방어·젤리슈즈·버터런, SNS발 반짝유행 빨라졌다",
+   "q": "대방어 젤리슈즈 버터런, SNS발 반짝유행",
+   "heat": "kmjournal · 12/22 10:43",
+   "article": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMFJySDNyVW9uWGlGWG0yRW9lYVc3Y3FvcXlXeXpxU2FOaHc3U01pZ2tLWGwxdzgxd1BHcklZZnJnTnRZOTlHZDBNc2J4WUNWZjJhWUFTX3pHME1WQ3EybmVtWGU1Ukk2UEZJ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
     "reels"
    ],
    "tag": "AI",
-   "t": "이삭토스트 ‘이순채’급 화제성, 우리 브랜드도 가능할까? 이주의 일잘한 브랜드 4",
-   "q": "이순채",
-   "heat": "캐릿 Careet · 12/21 10:03",
-   "article": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Rc2xWaU1zZGhhS1JBQW8tWGVLazA0NW1Fb1Y2aHBBd3k2Q010eFE2eXpSdFh0eHZoeEdYdjBKQ3g?oc=5",
+   "t": "일룸, ‘일룸 영업사원 변우석과 지금 책상 쓰러 갑니다’ 화제",
+   "q": "일룸, ‘일룸 영업사원 변우석과 지금",
+   "heat": "바끄로뉴스 · 12/22 10:38",
+   "article": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GVTV3bGxDbXptbjI1RzdITkI2OW1pQzFDT0ZMQkd5M0ZtMzZFc1N0NWRkckhEZ25tUENsa3BsbzUycS1KaTVLbkpyREFiY2hpVU01c056WE1IZUQwS1ZmQmx2TnBJMTQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "변우석·돌고래유괴단 만난 일룸, AI 이벤트 화제",
+   "q": "변우석 돌고래유괴단 만난 일룸, AI",
+   "heat": "캠페인 인사이트 · 12/22 09:25",
+   "article": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03UEFlRjQwR1g2d3MzUC1hVjlCRTNkZmtvbjZicGl0eWthdWtWMEtFVXJhSU04VG82Q2RVcW9mNl9LSVJHeTRwUXFGcTVldzl5SmpPaEwzd2QwVnpkcGtNYkZCT0FkMm5kR05nWWUxcXJKTC0t?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "[화제] 시니어 경험에 AI 더해 글로벌 출판까지…임종심 작가, AI출판물 부문 최우수상",
+   "q": "화제 시니어 경험에 AI 더해",
+   "heat": "아웃소싱타임스 · 12/22 06:00",
+   "article": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0OFQ3NUluNll3am5oMHMtT2hWZU44b1U0UDV4eWxoUnE5anJ3ZU02OWxTLTV2dHNzbjJSb20yOHd5WEhKb0Z6VFNkZkg2THNyQ2VNbVZSalBtTGNMd09CS2UxbzdOUzk0bVVydGs5Y21oUQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "화제의 AI 비서, 일잘러 직장들은 피클을 이렇게 쓴다",
+   "q": "화제의 AI 비서, 일잘러 직장들은",
+   "heat": "하퍼스 바자 코리아 · 12/21 15:17",
+   "article": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNng5NmRLYzVUTVV1dzI1dFZRUnVOaGZOeEhYTFF4R2plN3VrSUhTRVNjdnhlMkczTWlaY0MtUzlJQlI5OVl0a205WndZb194bEUtTWNyODZpbms?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -41,25 +101,25 @@
   {
    "plats": [
     "x",
-    "reels"
+    "threads"
    ],
-   "tag": "AI",
-   "t": "송혜교·공유 '천천히 강렬하게' 파트2 하룻밤 베드신 화제",
-   "q": "천천히 강렬하게",
-   "heat": "AMEET MEDIA · 12/20 23:30",
-   "article": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xTlFXZ3BBeF9mTzB3TG9GZERPQWhOdFhWOGtqWkNIdE5fVE1Vb202ZTdiR0FXS2RzTTJOZTRGVEpRc1Ffa0JZYUo1Nnc5Tjk1dFZFWFR4dkZXaXA1X041c3JyRmc0MzBDSjNpOG42N1htdmtDQ0Nz?oc=5",
+   "tag": "밈",
+   "t": "[포토뉴스] 롯데백화점, 롯데월드몰에 ‘듀오링고’ 팝업 국내 단독 오픈",
+   "q": "듀오링고",
+   "heat": "CNB뉴스 · 12/21 16:14",
+   "article": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81bXBEQjAydUliNHZxbDF0STNEZ1ZQQVFEWWFZNl84Z0NLU1F3WDY0YzJqM0ZMMXZLdG1iVDlTTlhDemVqTkd1ZVJncDRrVGhGWm9XSENQOUZpbl9Fc1RIZDRCLWxUWUZPSXNn?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
    "plats": [
     "x",
-    "threads"
+    "reels"
    ],
-   "tag": "밈",
-   "t": "[가요 연말 결산②] '야호' 외친 리센느·'배드' 신드롬 에이티즈… 중소돌의 반격",
-   "q": "야호",
-   "heat": "한국일보 · 12/20 10:29",
-   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44M0E0cmxjLW9YLWxXZ2VMM3o5ZlRXbldoWDJlUTNIVnZNLUh2MnE2cU9KdVlSM1VuZVRsREZFeEVtZ3RUZ09kdm95V3FHbHNUSEJQLXRJdTNIZzU4YXE4a1lKMHIwMWtudlhHQ29B0gFzQVVfeXFMUFpzR1hQYllIWHc4V1dsVUtBeEhHX19vUHRCdHJZTU9la25NYXJsajBGdDE3QkItdjJRSUdMZV9Jem5ldDczQ0VTWWgwcFRmVy10aG9xbFV4ZGhheDN6NWY1Q3JfR3o1amF4cC1fQ29nSTFtRQ?oc=5",
+   "tag": "AI",
+   "t": "“쇼츠로 돈 벌기 힘들어져요” … 내년 유튜브서 달라지는 6가지",
+   "q": "쇼츠로 돈 벌기 힘들어져요",
+   "heat": "매일경제 · 12/22 05:30",
+   "article": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52ZDI2TGZydWNKblNiUVN1d2F2MGUxbmJqTUxlX2w5Z2ZqUDlRSEVjTjA4UHRfb2xkVnIwRnRLbkg5TWdYWEVuZ0hXck1yZw?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -67,71 +127,11 @@
     "tiktok",
     "reels"
    ],
-   "tag": "챌린지",
-   "t": "베스티, 데뷔 13년 만에… ‘연애의 조건’으로 음악방송 첫 1위",
-   "q": "연애의 조건",
-   "heat": "Chosunbiz · 12/19 09:59",
-   "article": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjZwdTdpWWwyRE5pNlJveDRhdG1FaWdrYXdsQVQ2MTRKcGlqOWhKZFRnWGdMRExpQzFyeXduWGdjbUhSekZWR05sd0FZbDVWdnJvd2gxVW9kRFQ5UzAxY3pQRDQyNWNrSklTMVgycmlHNVFVTE9idlA4c0htRno5UWZHUG03M0Fuemg0MTZoWUh1SUXSAacBQVVfeXFMTWJuNkFManhhZl8zWkY1elI5aHFZZnQzak9hdEVNSmJaNVJpak1CU3BEZHNJZS1ncmxacGJkQ2hONTVlbnMzQTN4RkRqYmlWTUVsWFNFc3NVLWNzMVRudzhTSDBRQXFIUUN5REg3QThLN2NCc3hDRmRUMjcxbk5qaHhqanFOR2VtOXN5eGY2M0x0TmkzLUdpWmdpQ0RwbnN1b0UySXlxZ2c?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "AI 브리핑이 안 뜨는 이유, 검색어만 바꿔도 해결될까?",
-   "q": "AI 브리핑이 안 뜨는 이유,",
-   "heat": "오픈애즈 · 12/21 08:02",
-   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zbEdSYWlzalozcXJBeWJQd1kyel9ObmtHZDdJaTRWRW1qWExSWG9ya0lUTmRHWUI3ZFNUZDVpNm5hd3J4dlJuWGNWVGlWTXZsUWV1eC1WRkRDc3ZKdlhfdjE5VThUZWJrRV9hOEhR?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "[게임 풍향계] 범죄와 폭주전의 ‘GTA 6’ 게임서 법을 준수하는 챌린지 화제",
-   "q": "GTA 6",
-   "heat": "https://www.climatepol.com/ · 12/18 14:26",
-   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wbmp1cHlSM3duZXlBTEM5el9nTjdhSjlBdXRzZk80OWdsVUEyY1lDT2RHWjRvd3R2bmdvWDJXVUNVcVlUNzlMZHoxSEFNbzg4Unh6LXFwMUc5V1RlSFVRc2JpZVpCRlFXQU53Zg?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "강동원 베스티 화답 강동원 등판에 해령 감동",
-   "q": "강동원 베스티 화답 강동원 등판에",
-   "heat": "판다랭크 · 12/19 14:00",
-   "article": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbDJkR2JKdjdYU2VJLWY5bGl5SGVaMjV6QTFPU1dZdG1VSXlteVk3eWJaVDJOUG9qZC1sWmZSLWlXdkhmR3dMMWdxT3VGNm1mUW52M0F4ZXN5QW1oTVl0UFpLbHJ1Zw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "경복궁서 무슬림 집단 기도?…SNS 화제 사진, 알고 보니 ’AI 조작’",
-   "q": "경복궁서 무슬림 집단 기도? SNS",
-   "heat": "연합뉴스TV · 12/18 11:35",
-   "article": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xamNCYmxYTjJaWlNjbWZMZEFMNVJpeVhBRzg1N0hoSWo5cWt5WDNkTkN5Zkk0V0JoQmlJNElaY0VYUmFrTThCaEtzUExYTEowUDVjM2tiRDZ1NHJEei1VUzVCYlRaQm8?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "광둥식 새우 요리, 건강에 좋은 버블티 등 다양한 트렌드가 소셜 미디어를 강타하고 있습니다.",
-   "q": "광둥식 새우 요리, 건강에 좋은",
-   "heat": "Vietnam.vn · 12/19 10:29",
-   "article": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHdiM1g5ck5HMFU0ZDZHNTJ6eWVLdVRZRkY5bkhubXZGckYzX0lENG5IbjNCYkNYMkZlc0toTHFmRXpUNHMwQWExOUxVTlZzRU1HbF96eVI5T2hTTURpdVJLT04wbjFYUXFsWGlJZ21PVDlrWWdZSFlIdFlWdGxjV0dLT0RxbDZnajNQMjBrcVlPUUV4MlltM3NPRUtYam5ueVFQXw?oc=5",
+   "tag": "숏폼",
+   "t": "베스티 ‘Thank U Very Much’, 틱톡 42만·인스타그램 릴스 17만 건 돌파···발매 12년 만에 ...",
+   "q": "Thank U Very Much",
+   "heat": "스포츠경향 · 12/21 17:43",
+   "article": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSjNPX3lBVVlVTFV2UWFROTJFX01FQWowMFVnRENrNWluSVF3VUFsZ2tXM3QwQXlFZHdRN3FlM1BacHh0am9ZYjRXcVY1Z19INjVuUnhjQm54RDM5VFHSAWNBVV95cUxPU1FIdFZYRXVkTE5RWVNlMEFhZEJpc0VyOU1MdERBZU1vc2ZqZlFCaFBxSkRQTnVLMHRQWk9zZHQxWk9TbGJNZ1BYRTVBQnA1YmdJOTF4b0tkTmdDTnFya29KcUE?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
