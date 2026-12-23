@@ -1,16 +1,16 @@
 {
- "updatedAtKST": "2026-12-22 12:45",
+ "updatedAtKST": "2026-12-23 12:13",
  "trends": [
-  "유품 정리",
-  "국무회의",
-  "축구 감독",
-  "강원 fc",
-  "경기도",
-  "대구신문",
-  "박군",
-  "박보검",
-  "로렌젠",
-  "대상포진백신"
+  "구축함",
+  "clint eastwood",
+  "클린트 이스트우드",
+  "롯데리아",
+  "사관학교",
+  "페어차일드",
+  "카를로스 카라스코",
+  "원자력",
+  "헌법",
+  "박유천"
  ],
  "news": [],
  "hot": [
@@ -23,7 +23,7 @@
    "t": "음원 스트리밍 시대는 갔다…AI 리믹스·숏폼 챌린지로 진화하는 음악 앱 [가요 뷰]",
    "q": "음원 스트리밍 시대는 갔다 AI",
    "heat": "데일리안 · 12/22 11:00",
-   "article": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WWM4RDdrTUxSNWt4SjhESi1kTElKcXU5ZUNXMV9IOTRnWHQ0NkVVN1EtZFZWQjRwdkJON3FkSF9OcEZmRTZfazV0WXZlVnJkRHc3Ug?oc=5",
+   "article": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdXFfc1F0clo2MHVHeE9zeWNhY3BjcW1rZ2syM0FIRVZwWUdpdEZXS1hQS05WS05FQzdMNkU2aXRjdVFRRS00NDlQNEV6Sk9hQWxQVkwxcE0xWHRKTy13d3lpek5HR3JUODFKTWt0ZkotV05ONXdjWUM3MTZMYTFWWW5mdG10QmxEbDBabkNaaHlaVnRxVnVrcGQyTkEza19ZUEFWU29QdUd3eTBURk1ULW1Qa3BILXJ6QW81dzJHVFFxc2QzN3hUWXlYMUVxNERsc0tiREdOX0FNb2RubXE0NXktWmdnTFFHOGFHcnBtQ1dIb2RYa256VmEzdjBMaHUyOUdDZXRtWTJYMG1wamc?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -41,6 +41,54 @@
   {
    "plats": [
     "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "[유머] 왜 유행인지 이해못하는 사람많은 남자밈",
+   "q": "유머 왜 유행인지 이해못하는 사람많은",
+   "heat": "인벤 · 12/22 10:16",
+   "article": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrNXZpcnZZZ1JrdlhaeTdiOTUyOU9NRmdmNDBSSmFadlZDYzJsMllZa0VPM2wtSWtiSm5LenU2THJOTVY4RUlOdHVtclkwM2xCbGt1aENrR2JjekVzV3dnWkxR?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "티저만 1800만 뷰…'대체불가 대한민국' 홍보 영상 화제",
+   "q": "대체불가 대한민국",
+   "heat": "전자신문 · 12/22 18:49",
+   "article": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mbmY0VmpXMng1YkFmNDZnR01qV1dDeVB3Sm1KalViZjdhcThZQ1RHRDQ0QXlOcmRvbUU5cEFjZjhOS09ncTZ2U2NibXF1dw?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "이효리→옥주현 핑클 완전체, 27년 세월 거스른 폭발적 화제성..15시간만 250만 뷰 돌파",
+   "q": "이효리 옥주현 핑클 완전체, 27년",
+   "heat": "스타뉴스 · 12/22 16:45",
+   "article": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42cGZIbGhjVnhfckNuS19EYXAwZzJfR2ZneDY1YmV4elVwMk9vS2M5Y1ZQdUlFZ3c3QjNCekFyLUh4enBGMS1DYm1GWk9NWGpCNzVhUDFpQ1Z5X3pXYXRRZXV0UV9FSXNWV0NqR2tmSFhiMDQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "저절로 연주하는 AI 피아노와 발레의 만남 강렬...글리치루드 융합예술공연 ‘라인’ 화제",
+   "q": "라인",
+   "heat": "클래식비즈 · 12/22 16:22",
+   "article": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FdzJDdG01cFZ6TzBZWTh6aWswQ2tVVWFCejdFTGt0UmRLbXdHYm5Gd2RPMmZBLXdTMXVoMnRKNDJKUTFlOGVKQWdqQVBXWExtRFhmRQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
     "reels"
    ],
    "tag": "AI",
@@ -48,6 +96,18 @@
    "q": "일룸, ‘일룸 영업사원 변우석과 지금",
    "heat": "바끄로뉴스 · 12/22 10:38",
    "article": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GVTV3bGxDbXptbjI1RzdITkI2OW1pQzFDT0ZMQkd5M0ZtMzZFc1N0NWRkckhEZ25tUENsa3BsbzUycS1KaTVLbkpyREFiY2hpVU01c056WE1IZUQwS1ZmQmx2TnBJMTQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "챌린지",
+   "t": "베스티 '연애의 조건', 빌보드 '글로벌 200' 첫 100위권…84위",
+   "q": "연애의 조건",
+   "heat": "싱글리스트 · 12/23 09:49",
+   "article": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Daldnc1R1QmxCeWZoOFI4VzNPbTF2RUYwZ1BqVmJfZ3ZPWU5kYW9LSE5nMXkwWllEckdpWHc2bkczUFJpVWhBMC04Mjd1MzBNVjRkWVIwZ3o1dTBzb3EzbktSdmx2QQ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -72,66 +132,6 @@
    "q": "화제 시니어 경험에 AI 더해",
    "heat": "아웃소싱타임스 · 12/22 06:00",
    "article": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0OFQ3NUluNll3am5oMHMtT2hWZU44b1U0UDV4eWxoUnE5anJ3ZU02OWxTLTV2dHNzbjJSb20yOHd5WEhKb0Z6VFNkZkg2THNyQ2VNbVZSalBtTGNMd09CS2UxbzdOUzk0bVVydGs5Y21oUQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "화제의 AI 비서, 일잘러 직장들은 피클을 이렇게 쓴다",
-   "q": "화제의 AI 비서, 일잘러 직장들은",
-   "heat": "하퍼스 바자 코리아 · 12/21 15:17",
-   "article": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNng5NmRLYzVUTVV1dzI1dFZRUnVOaGZOeEhYTFF4R2plN3VrSUhTRVNjdnhlMkczTWlaY0MtUzlJQlI5OVl0a205WndZb194bEUtTWNyODZpbms?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "숏폼",
-   "t": "틱톡·릴스 합산 59만 건… 베스티, ‘땡큐 베리 머치’로 연쇄 역주행 돌풍",
-   "q": "땡큐 베리 머치",
-   "heat": "스포츠동아 · 12/21 08:32",
-   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95VHhhUFVLeGJQN1IwM2xVNjhvOEZXdFF1U0d6WkszRkhwaS1OdHlNMTVkQm83dVFleHdwcG5vUHhIUWhuRmppdzR2bXVqM1V1T3dCbGVWWHA3UFEyT1VRVk1GdC1GaHQwdXc0cWJB?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "[포토뉴스] 롯데백화점, 롯데월드몰에 ‘듀오링고’ 팝업 국내 단독 오픈",
-   "q": "듀오링고",
-   "heat": "CNB뉴스 · 12/21 16:14",
-   "article": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81bXBEQjAydUliNHZxbDF0STNEZ1ZQQVFEWWFZNl84Z0NLU1F3WDY0YzJqM0ZMMXZLdG1iVDlTTlhDemVqTkd1ZVJncDRrVGhGWm9XSENQOUZpbl9Fc1RIZDRCLWxUWUZPSXNn?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "“쇼츠로 돈 벌기 힘들어져요” … 내년 유튜브서 달라지는 6가지",
-   "q": "쇼츠로 돈 벌기 힘들어져요",
-   "heat": "매일경제 · 12/22 05:30",
-   "article": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52ZDI2TGZydWNKblNiUVN1d2F2MGUxbmJqTUxlX2w5Z2ZqUDlRSEVjTjA4UHRfb2xkVnIwRnRLbkg5TWdYWEVuZ0hXck1yZw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "숏폼",
-   "t": "베스티 ‘Thank U Very Much’, 틱톡 42만·인스타그램 릴스 17만 건 돌파···발매 12년 만에 ...",
-   "q": "Thank U Very Much",
-   "heat": "스포츠경향 · 12/21 17:43",
-   "article": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSjNPX3lBVVlVTFV2UWFROTJFX01FQWowMFVnRENrNWluSVF3VUFsZ2tXM3QwQXlFZHdRN3FlM1BacHh0am9ZYjRXcVY1Z19INjVuUnhjQm54RDM5VFHSAWNBVV95cUxPU1FIdFZYRXVkTE5RWVNlMEFhZEJpc0VyOU1MdERBZU1vc2ZqZlFCaFBxSkRQTnVLMHRQWk9zZHQxWk9TbGJNZ1BYRTVBQnA1YmdJOTF4b0tkTmdDTnFya29KcUE?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
