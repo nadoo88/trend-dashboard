@@ -1,19 +1,36 @@
 {
- "updatedAtKST": "2026-12-27 11:23",
+ "updatedAtKST": "2026-12-28 11:44",
  "trends": [
-  "보일러",
-  "네이버클라우드",
-  "기안84",
-  "하계 올림픽 탁구 혼합 복식",
-  "폭음",
-  "박정우",
-  "서희원",
-  "박승규",
-  "thứ hạng của newcastle gặp man city",
-  "한화오션"
+  "김민재",
+  "난방",
+  "음주 운전",
+  "고덕역",
+  "카를로스 발레바",
+  "kf-21 보라매",
+  "이효리",
+  "극우",
+  "정치",
+  "연말정산"
  ],
- "news": [],
+ "news": [
+  {
+   "title": "핑클부터 소녀시대·카라까지…새해에도 장수 아이돌 귀환 러시",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjQ1LVhxb0NvMTluRG1qRm9xaVBGTE1HTTNIakRvMzdLQXdfREJJTHRmLUh3OUtYZjhnU1J1d0pjU3pXeFRuSXpNQlUzaDBmbDFfanZycVE1dERhUWdFb0dqU1Fxb3Ayb09pNjRuQmllNDNqVkZTVlFKcnUtN1F4RA?oc=5"
+  }
+ ],
  "hot": [
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "[인벤어워드] 박현준, 올해의 밈 뭐 있었는지 찾아줘",
+   "q": "인벤어워드 박현준, 올해의 밈 뭐",
+   "heat": "인벤 · 12/28 09:00",
+   "article": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laS1NblBkRmFNWmNHeTlOd0t4MHdoVWR0UGlnM3Q3a1A4MXNkb1JwbVFILTlhQVF2Z2p1dUJBRGFrRDVzNi1TVTJqZVY0a251dDJHSUxnZzNFMVJ0elE?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
@@ -24,6 +41,18 @@
    "q": "유행 한철, 열심히 써라",
    "heat": "스포츠조선 · 12/26 09:39",
    "article": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFpWZk91clREN1FZWDROb24zNk1fT21iV2UzZGtGaTF1cUJvYzVzSGhGZW5fSm1UWmxHRVM0UFdINmVjM3ZNTDZzQ1B2M3lIV3F1ekVnOThfVWZueGp0cFRTTG1nRG02ODdOMEhOZUNVcU9xOHlwYmx3SWN3aVRTbzh5ZGg?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "reels"
+   ],
+   "tag": "AI",
+   "t": "[KOL 인덱스] “은행·거래소 AI 사이버공격” 커뮤니티 주목… 비트코인 청산 구간·장기 보유 물량 이동 화제 外",
+   "q": "은행·거래소 AI 사이버공격",
+   "heat": "토큰포스트 · 12/27 09:31",
+   "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DT3JrdlBGa09tR2xncjB4TjdTaVNyWUJvWmJaMmJhYjhmYjZneWRKUVBCemFidVBXZnJpSmFsVlpHYVRhTV9ITDVnQUNOcjJJTFhVbFk5WkdLeU9jQmE5ZtIBZkFVX3lxTE9JaVVqSGk5alB6TGtPR0ZCc0NkVVZCZXdfRWx1Y09GMWlSczVlcXZtZ2EzVlRXMXU0RDlfS0Y5SXEycUsxUGhmUWZKenBmZUY2MFVicjJvdmthdS1NWll2cXdhWTExQQ?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -52,14 +81,14 @@
   },
   {
    "plats": [
-    "x",
-    "reels"
+    "tiktok",
+    "x"
    ],
-   "tag": "AI",
-   "t": "미국 대학 배구 출신 케일라 시몬스, SNS 일상 공개로 화제",
-   "q": "미국 대학 배구 출신 케일라",
-   "heat": "Dosya Haber · 12/27 01:43",
-   "article": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ySFEwZFUyckdhc2VYY0ZGbHZYNktlZ294dF9XWThLcFBMcjNmWFFkcmprWXNSS2pOeWxXVkpaQnMxa2RPWjVKelJfb21hODV6UjlKMEFKaHVNWk1NOUhkWGVScWI?oc=5",
+   "tag": "K-POP",
+   "t": "핑클부터 소녀시대·카라까지…새해에도 장수 아이돌 귀환 러시",
+   "q": "핑클부터 소녀시대 카라까지 새해에도 장수",
+   "heat": "이데일리 · 12/28 10:52",
+   "article": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjQ1LVhxb0NvMTluRG1qRm9xaVBGTE1HTTNIakRvMzdLQXdfREJJTHRmLUh3OUtYZjhnU1J1d0pjU3pXeFRuSXpNQlUzaDBmbDFfanZycVE1dERhUWdFb0dqU1Fxb3Ayb09pNjRuQmllNDNqVkZTVlFKcnUtN1F4RA?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -80,10 +109,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "미카일라 드메이터, 크리스마스 테마 화보 공개에 해외 팬들 화제",
-   "q": "미카일라 드메이터, 크리스마스 테마 화보",
-   "heat": "Dosya Haber · 12/26 02:52",
-   "article": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PZGpUTnI4d085MVRyaDU5OWVET2JlM2ZVZDJ2TVpZNW9wZDVMR0N6akQ2Z25wa1hERkxjd0RpVWhxOS1CODJTTnhuVnBRSXBNQUpHc2h2V1Y0UmpRdVNoWUVPdDk?oc=5",
+   "t": "CJ제일제당, 흑백요리사3와 손잡고 K-푸드 글로벌 확장",
+   "q": "CJ제일제당, 흑백요리사3와 손잡고 K-푸드 글로벌",
+   "heat": "스트레이트뉴스 · 12/28 11:25",
+   "article": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMWlVSUYyUDdVY1Z5ZDBjVFZfN1VkXzg2MERCVTlZS1RTVDhlVDRUTkxNWXV1MzkxMDJ5c3FnN0xmQVd6aVpHLUJlWTc4MmJSOWFCZU1iVE5TV3AwVVdIQkxSeVA1dWtIZXc2ZjVvTnVTNWPSAXdBVV95cUxNQ0x4MG5LREtoSUVZTklFRWNVcTFhMk1xUzRDN01fSHpDa0VhMW5qbndEYjhfajQwUkItbWpKdUNmeS1tYXJwZy02NERoX25WbnNQd0luMXhGRXQwbzZiWXdNUVlnRERwU3JWemkzNmc5bnVGdExVbw?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -92,10 +121,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "봉준, ‘2026 SOOP 스트리머 대상’ 수상…‘무정촌’은 콘텐츠 대상",
-   "q": "2026 SOOP 스트리머 대상",
-   "heat": "지디넷코리아 · 12/27 08:57",
-   "article": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmcFNpcGRPMnI3QXNvbUMxNDJjU0drR1pLRWpNSEdveHdBZ3VPUDktZl80YzBLbi1xcGQzWExtR1dSeDBDY0FoejM0Yl93OWhKUE9CM193?oc=5",
+   "t": "'AI 검증·가성비·골목 동선'…문체부, 빅데이터 5억 건으로 본 2027년 7대 사회문화 흐름",
+   "q": "AI 검증·가성비·골목 동선",
+   "heat": "케이트렌디뉴스 · 12/28 11:07",
+   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JdTlUYTY3aktQbXhNSjFyYkI2UHlOZi03MDBGUHdOU2Q1QnpVTHVNOF91UGNXRmotdTFtdmFzSTRWU05fbUUxVXQxbXFFV3dWcWY4S25TY2pJNmZhVXJfbkJpdmo5WjlhQkR4eDVnMA?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -104,34 +133,10 @@
     "reels"
    ],
    "tag": "AI",
-   "t": "[Opinion] 꾸준함을 소비하는 시대 [문화 전반]",
-   "q": "Opinion 꾸준함을 소비하는 시대 문화",
-   "heat": "아트인사이트 · 12/26 16:44",
-   "article": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZEh3QzJpem5wLXdiQ1Q4T3I2UWVoanBYcWJFdFR4WnRDNGgzWERQU3prNVN6X3B3OV9OdlpaTFZXb1VxZ2gtNDRsSy1nbFVDQ2dnMm1qSlBhbXJIb2VEVg?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "숏폼",
-   "t": "30분 만에 끝내는 AI 숏폼 제작 A to Z",
-   "q": "30분 만에 끝내는 AI 숏폼",
-   "heat": "브런치 · 12/25 17:02",
-   "article": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44U2I0eVZaZmRieENaVkIxVFE0QnpxdlJudzh2dFNYTk1FaGFsS05HWWRySUp4QXRjYmR5OFlFTmxBbmpFTEZKaWlmZWk?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "\"한은-대구 궁합 68%, 서울은 20%\"… 지방 이전 반발 풍자",
-   "q": "한은-대구 궁합 68%, 서울은 20%",
-   "heat": "한국일보 · 12/24 16:04",
-   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WV0FESkstYW1MMHZUdEluYUJ1X0Q1eDNpQUZVVHd6ZUhIYmw0aFBrSU9ORS00d25MVmlvOGUtc2MyNTZpWFdYNkd5OXpBN3dhWjZjQ3JPbUVqSDhUU2pTX2ZHVEJKci1jMlN6VVlB0gFzQVVfeXFMUGN4MGxiNUlESmRxVmpWZElOckRLNXYyYnhmZVFtS2RGckNjclVxRnhpVXZiaE85WDFadE55VHZCbnZ4UnBTNk4zRHVUWngwODBMblk5ZVAxSnRrVVRRalV1M3R3ZHBsOXNfd08zejJ1VlBhWQ?oc=5",
+   "t": "2027년, AI·취향·관계·가족·건강·경제생활·K컬처 7대 사회문화 흐름 전망",
+   "q": "2027년, AI 취향 관계 가족",
+   "heat": "뉴스핌 · 12/28 08:33",
+   "article": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HcF84NndhWEw3ZldNRnlIX3VlQ2RDQXhkcW9aMzR2bmNTOGpNdmUyNVEzZThYVVVkdWJoZl9jMkhBaG1Bb0VWanE0Z3pLaG5BZGlQSmJvNnV2ZGVM?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
