@@ -1,19 +1,48 @@
 {
- "updatedAtKST": "2026-12-31 12:33",
+ "updatedAtKST": "2027-01-01 12:40",
  "trends": [
-  "해병대",
-  "이승우",
-  "청년문화패스",
-  "하나은행",
-  "피닉스 대 필라데피아",
-  "롯데하이마트",
-  "전북은행",
-  "정부",
-  "연휴",
-  "캄보디아"
+  "배현진",
+  "발전",
+  "장윤기",
+  "해양 오염",
+  "채널a",
+  "김상환",
+  "여자 월드컵",
+  "대구신문",
+  "용인반도체클러스터",
+  "구금"
  ],
- "news": [],
+ "news": [
+  {
+   "title": "[기획] ‘연애의 조건’이 증명한 새 공식… TV 무대 떠나 숏폼으로 간 K팝",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pV1k2QnpiemFmdWZhUDVmbzBHSC1DRnZEcFBFaExwNlVhY2ZHaDdMNE5QU1NJckJvNVQyS3paS2toVlhRN2dELWstNGVRVFBtbDZZY3lR?oc=5"
+  }
+ ],
  "hot": [
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "'6-7' 밈부터 식탁 밑 포도까지…새해 행운 부르는 SNS 풍경",
+   "q": "6-7",
+   "heat": "전남일보|진일보 · 01/01 08:22",
+   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sVHhvYWltcVNlVi14ZmRKTmx6c3p2bUNWWmxUTGswTFVIUW9YYmVfLVpTTlRNc2wyLWUyN1loemg3czJrRmdOVjh1QkM4aEtYTEFsQzNBbTBqR0ltckxYa3RRbUhkTE1RZW9uUkVpYw?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "x",
+    "threads"
+   ],
+   "tag": "밈",
+   "t": "李대통령이 외친 \"6 7 6 7\"… 죽은 줄 알았던 밈이 부활했다",
+   "q": "6 7 6 7",
+   "heat": "조선일보 · 01/01 05:11",
+   "article": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2pZRTNaV1J1dEQweXo2bVZtd3lCUkxqeVVxcTZ3WFoxcGYxUGdZb005andQX21qYjYxNjZNZHgzVUNBeUJlWXVLcFJRRWtRN0FQdWcwTWpqOGhPLWZqN0hxQXZVTzFDYjFPT3dHbnM0S0Y0NEVZbndrbHQxamFqc0tkVlQ?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
   {
    "plats": [
     "x",
@@ -53,18 +82,6 @@
   {
    "plats": [
     "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "2026년 전 세계 콘서트 매출 TOP 10 글 화제",
-   "q": "2026년 전 세계 콘서트 매출",
-   "heat": "시사매거진 · 12/31 07:20",
-   "article": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yRGxyUUlKQ2lkc2VaTFhrOExwWXZLbDg3eXRvZm4tTUxUdmlrdndncmx5bGpfWnN1VGhaLVh6eDdmSmJrME5fNjRpdllrUWp2ekp4TUdzSUpsSDBBZ1Z5U0xwMlRSSW4wdVdiYkpoQVZZVThtbTJZY1lOdw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
     "threads"
    ],
    "tag": "밈",
@@ -72,6 +89,18 @@
    "q": "밤티",
    "heat": "머니투데이 · 12/30 06:00",
    "article": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kaHJocHc1cENuRThxUXc1UXFpLW40UG5IY0ZMWnJ4STNUWDFOYkdqcG9HckpJS1RIdV9GaTVUb1E1ZFdzU3VIY0dfZzItdzN2NWtBSC1MSDVUWGdTbzN6OUUyWWQ3Rk9WUXMw0gFwQVVfeXFMTlIxM0FZU3FqNFZsWlZHWWdXVUFpQ2xIdnFCTG9ZSFZiWVlhTGhEcGRzTGNLLVdfalJhVHR4a1BJUUhORXoyaWN3cmEzZkVuX2tYNXBzLVlmcW05US1MTUVlZnFBRW9fNlBucFAya1M1bg?oc=5",
+   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
+  },
+  {
+   "plats": [
+    "tiktok",
+    "reels"
+   ],
+   "tag": "챌린지",
+   "t": "[기획] ‘연애의 조건’이 증명한 새 공식… TV 무대 떠나 숏폼으로 간 K팝",
+   "q": "연애의 조건",
+   "heat": "위키트리 · 12/31 16:36",
+   "article": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pV1k2QnpiemFmdWZhUDVmbzBHSC1DRnZEcFBFaExwNlVhY2ZHaDdMNE5QU1NJckJvNVQyS3paS2toVlhRN2dELWstNGVRVFBtbDZZY3lR?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   },
   {
@@ -108,30 +137,6 @@
    "q": "귀멸의 칼날",
    "heat": "매일경제 · 12/30 09:43",
    "article": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81U0IxTEVuUWxlRlBmdGthZFNhelVKODNlV1gxZVJLNWFzbThpcjZQWUJQMWI3MEVuZGlaVklyLTZ2X21mQjRLMm56YVl2aXF6SlE?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "\"단과대들 참석자 경쟁\"… 게임·밈으로 연대하는 청년들",
-   "q": "단과대들 참석자 경쟁",
-   "heat": "조선일보 · 12/29 00:51",
-   "article": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWw2bUlZcGJqSWowa1pZWko1MlBqOE9oZUo5NmZQOG9mSmtHckpBbGFyYWM4NmZMYmljTVJESUpVZlF6Ny1jRFNtaC1YV2JCVzF1Y1ZZbkR3eFR2VEZ1d2JVb2VxaHBHazRYZ002LUdYbnNIanNlMnlVWTE4by0tZVpnRzN2VmxNc3R5WXB6WXo?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "“올해의 트렌드는?”…CGV, 보신각 앞 대형 전광판서 ‘2026 CGV 트렌드 어워즈’ 진행",
-   "q": "올해의 트렌드는?",
-   "heat": "케이트렌디뉴스 · 12/30 20:10",
-   "article": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMa0RuYmlvZmhFUGRhb2NoT0Jid3FLQ3lqZ00tSm1FR2U1d25QR25BNFlMMVIyV0ZLbHZ4SWw0SE81YWU5Njd0ZWtJYldzNVBFWk0wOUV0X3FVaDh1UnhVa2tFeWlSTWJxSVE2bWR6d3U?oc=5",
    "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
   }
  ]
