@@ -1,143 +1,17 @@
 {
- "updatedAtKST": "2027-01-01 12:40",
+ "updatedAtKST": "2027-01-02 12:15",
  "trends": [
-  "배현진",
-  "발전",
-  "장윤기",
-  "해양 오염",
-  "채널a",
-  "김상환",
-  "여자 월드컵",
-  "대구신문",
-  "용인반도체클러스터",
-  "구금"
+  "자산",
+  "이수정",
+  "광명시",
+  "신지애",
+  "부사관",
+  "추경호",
+  "송미령",
+  "강원도민일보",
+  "익산시",
+  "박보영"
  ],
- "news": [
-  {
-   "title": "[기획] ‘연애의 조건’이 증명한 새 공식… TV 무대 떠나 숏폼으로 간 K팝",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pV1k2QnpiemFmdWZhUDVmbzBHSC1DRnZEcFBFaExwNlVhY2ZHaDdMNE5QU1NJckJvNVQyS3paS2toVlhRN2dELWstNGVRVFBtbDZZY3lR?oc=5"
-  }
- ],
- "hot": [
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "'6-7' 밈부터 식탁 밑 포도까지…새해 행운 부르는 SNS 풍경",
-   "q": "6-7",
-   "heat": "전남일보|진일보 · 01/01 08:22",
-   "article": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sVHhvYWltcVNlVi14ZmRKTmx6c3p2bUNWWmxUTGswTFVIUW9YYmVfLVpTTlRNc2wyLWUyN1loemg3czJrRmdOVjh1QkM4aEtYTEFsQzNBbTBqR0ltckxYa3RRbUhkTE1RZW9uUkVpYw?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "李대통령이 외친 \"6 7 6 7\"… 죽은 줄 알았던 밈이 부활했다",
-   "q": "6 7 6 7",
-   "heat": "조선일보 · 01/01 05:11",
-   "article": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2pZRTNaV1J1dEQweXo2bVZtd3lCUkxqeVVxcTZ3WFoxcGYxUGdZb005andQX21qYjYxNjZNZHgzVUNBeUJlWXVLcFJRRWtRN0FQdWcwTWpqOGhPLWZqN0hxQXZVTzFDYjFPT3dHbnM0S0Y0NEVZbndrbHQxamFqc0tkVlQ?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "2027년에도 밈은 계속된다…‘식스세븐’부터 ‘거제 야호’까지",
-   "q": "식스세븐",
-   "heat": "스포츠동아 · 12/30 14:52",
-   "article": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OdmY1OG5ob1NaSHdCLUpsajZjRnIydlJCY3B3NEY2WFdwTDFQbFBMTklkQ0xnYlBJa2xJYzFkM2d3Mm0tc1VaY3VkRlhEUzd5R2NYU3VlbzNjRmpHd2NPNEh4UlZKUFE5WWdGYkJ3?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "“미혼 앤 비혼“ 외치다 “거제 야호!“…2026년 인터넷 달군 ’밈’",
-   "q": "거제 야호!“…2026년 인터넷 달군 ",
-   "heat": "연합뉴스TV · 12/30 08:48",
-   "article": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xcWNUZTFNQlZsVHU0T2xNRnhFVC1MUndLTmpkQ3ZYdzdzRDBQVlhJMWdiOGtyMWtjQUZXenFmTEloOS00WkRCeDlvZFVtT2dZa3hwOWVUaUc0RmlyRzk3U2FWOU9JUDA?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "[2026 드라마 화제성 결산] 넷플릭스의 공세·SBS의 꾸준함·tvN의 뒷심",
-   "q": "2026 드라마 화제성 결산 넷플릭스의",
-   "heat": "반론보도닷컴 · 12/31 07:50",
-   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2cTlJQktKRFBOMFc4WTQ0ZjdKelpuMmhCdDRzaHpyMkdWcURjOEJTZzRKakZJYjVFSlB5ZExTWko4SFl0QTNYMHRrM2dvV1hlQTZKbW5WajJwRVNYblFSNEtNRVJreS1TTlFfaNIBcEFVX3lxTFBXclRibEN6dVdTY1M4b2JVZmdUYUt6VUt6di0yT3VsWmhjNEJtajNvY05GMFZNRURyaXNlOHM3bDFsdFgwZC1jdENNZWpROS1XZm5SUklIMkhITnZqOTRMN0RrSUgtVWl1RWhOcWM5VG8?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "threads"
-   ],
-   "tag": "밈",
-   "t": "올해가 '밤티'했다면 '야르'한 새해 되길 [2026 밈·유행어 연말 결산]",
-   "q": "밤티",
-   "heat": "머니투데이 · 12/30 06:00",
-   "article": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kaHJocHc1cENuRThxUXc1UXFpLW40UG5IY0ZMWnJ4STNUWDFOYkdqcG9HckpJS1RIdV9GaTVUb1E1ZFdzU3VIY0dfZzItdzN2NWtBSC1MSDVUWGdTbzN6OUUyWWQ3Rk9WUXMw0gFwQVVfeXFMTlIxM0FZU3FqNFZsWlZHWWdXVUFpQ2xIdnFCTG9ZSFZiWVlhTGhEcGRzTGNLLVdfalJhVHR4a1BJUUhORXoyaWN3cmEzZkVuX2tYNXBzLVlmcW05US1MTUVlZnFBRW9fNlBucFAya1M1bg?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "tiktok",
-    "reels"
-   ],
-   "tag": "챌린지",
-   "t": "[기획] ‘연애의 조건’이 증명한 새 공식… TV 무대 떠나 숏폼으로 간 K팝",
-   "q": "연애의 조건",
-   "heat": "위키트리 · 12/31 16:36",
-   "article": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pV1k2QnpiemFmdWZhUDVmbzBHSC1DRnZEcFBFaExwNlVhY2ZHaDdMNE5QU1NJckJvNVQyS3paS2toVlhRN2dELWstNGVRVFBtbDZZY3lR?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "송강·김유정이 효자네… 스튜디오드래곤 드라마, 국내외 화제성 싹쓸이",
-   "q": "송강 김유정이 효자네 스튜디오드래곤 드라마,",
-   "heat": "일간스포츠 · 12/30 14:18",
-   "article": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNjVXbWlvR0lqOWpWRzRLVnRjSEdpdHRWU0RiREMwSEZySkxRTlY4NjgzcXhldmR1VlJZVTdhc3c2d3Bkak1MZGw3MTlOaHNfN01SRXc5cmIwSW8?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "[2026년 예능 화제성 결산] 올해 예능 판 흔든 OTT...스타는 TV서 나와",
-   "q": "2026년 예능 화제성 결산 올해",
-   "heat": "반론보도닷컴 · 12/30 10:00",
-   "article": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaZGZYR0pYdUFyVjlrX1EtWlhrVGNuUFV2ek9EYW52Z3RzVGNNejRzVklKb3lENndOZFBmcWxqdEtyQU1MNF93blFRMHFlMnFIb3d6YTFfWkl4M3RLQXpNQk5CeUVDYll5QVgtVNIBcEFVX3lxTE9BckVfZThDUmlvRVpUVkhqUk9zV25aTXlaUHZjbTNXODNlSVdXUmN2dWQ1dFB1TWg1Ykw4SGNMT0NuS3luQ1ZVSDdadmlQZzhteVlvMmVSb1JhcEYzT3UwUEQ2NXFsZUphc0w2V3p5SGU?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  },
-  {
-   "plats": [
-    "x",
-    "reels"
-   ],
-   "tag": "AI",
-   "t": "극장판 나오지도 않았는데…닷새만에 AI로 ‘귀멸의 칼날’ 만든 남성 ‘화제’",
-   "q": "귀멸의 칼날",
-   "heat": "매일경제 · 12/30 09:43",
-   "article": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81U0IxTEVuUWxlRlBmdGthZFNhelVKODNlV1gxZVJLNWFzbThpcjZQWUJQMWI3MEVuZGlaVklyLTZ2X21mQjRLMm56YVl2aXF6SlE?oc=5",
-   "d": "최근 3일 내 뉴스에서 화제로 잡힌 소재. 지금 탑승하면 최신성 가중치를 받는 구간."
-  }
- ]
+ "news": [],
+ "hot": []
 }
